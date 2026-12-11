@@ -1,6 +1,6 @@
 # Anamika Nayak — Portfolio
 
-A responsive, single-page portfolio with a photographic coffee introduction, an animated spill reveal, selected projects, product approach, tool stack, career timeline, certifications, and direct contact links.
+A responsive, single-page portfolio with a photographic coffee introduction, an animated spill reveal, selected projects, product approach, tool stack, certifications, and direct contact links.
 
 ## Open it
 
