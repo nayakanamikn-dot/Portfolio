@@ -110,6 +110,16 @@
     status.hidden = false;
     $('document-accessible-text').textContent = '';
     $('document-viewer-title').textContent = `${link.dataset.caseBrand} · ${link.closest('.case-card').querySelector('h3').textContent}`;
+    const demo = $('document-prototype');
+    if (link.dataset.prototypeUrl) {
+      demo.href = link.dataset.prototypeUrl;
+      demo.setAttribute('aria-label', `Try the ${link.dataset.caseBrand} prototype (opens in a new tab)`);
+      demo.hidden = false;
+    } else {
+      demo.hidden = true;
+      demo.removeAttribute('href');
+      demo.removeAttribute('aria-label');
+    }
     $('document-fallback').href = link.href;
     dialog.showModal();
     $('document-close').focus();

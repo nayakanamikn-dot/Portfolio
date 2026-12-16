@@ -70,5 +70,44 @@
     "page_count": 10,
     "browser_data_url": "assets/case-studies/third-wave-coffee-coin-clarity.js",
     "view_format": "Original PDF"
+  },
+  {
+    "brand": "PhonePe",
+    "title": "A Second Pair of Eyes",
+    "category": "Payments · Scam protection",
+    "description": "A trusted family member approves large UPI transfers to new people before the PIN is entered. The proposal tests fewer scam losses while keeping genuine payments fast.",
+    "source": "PhonePe a second pair of eyes for UPI transfers.pdf",
+    "filename": "phonepe-second-pair-of-eyes.pdf",
+    "view_url": "assets/case-studies/phonepe-second-pair-of-eyes.pdf",
+    "page_count": 13,
+    "browser_data_url": "assets/case-studies/phonepe-second-pair-of-eyes.js",
+    "view_format": "Original PDF",
+    "prototype_url": "https://cute-cuchufli-c71042.netlify.app/trusted-approval/"
+  },
+  {
+    "brand": "LinkedIn",
+    "title": "Top Choice, With a Reason",
+    "category": "Hiring · Credible signals",
+    "description": "Every member gets two monthly signals, each with a reason in their own words, so recruiters see who truly wants the job. The proposal tests more replies while keeping Premium intact.",
+    "source": "LinkedIn Top Choice for everyone, with a reason.pdf",
+    "filename": "linkedin-top-choice-for-everyone.pdf",
+    "view_url": "assets/case-studies/linkedin-top-choice-for-everyone.pdf",
+    "page_count": 13,
+    "browser_data_url": "assets/case-studies/linkedin-top-choice-for-everyone.js",
+    "view_format": "Original PDF",
+    "prototype_url": "https://cute-cuchufli-c71042.netlify.app/top-choice/"
+  },
+  {
+    "brand": "Groww & Zerodha",
+    "title": "A Limit Before the Trade",
+    "category": "Trading · Self-set guardrails",
+    "description": "Traders set a monthly F&O loss limit on a calm day; when it is hit, F&O locks until the 1st while stocks and mutual funds stay open. The proposal tests smaller losses and longer-lived customers.",
+    "source": "Groww and Zerodha a loss limit F&O traders set before they trade.pdf",
+    "filename": "groww-zerodha-monthly-loss-limit.pdf",
+    "view_url": "assets/case-studies/groww-zerodha-monthly-loss-limit.pdf",
+    "page_count": 14,
+    "browser_data_url": "assets/case-studies/groww-zerodha-monthly-loss-limit.js",
+    "view_format": "Original PDF",
+    "prototype_url": "https://cute-cuchufli-c71042.netlify.app/loss-limit/"
   }
 ]

@@ -40,7 +40,7 @@ The page uses a fluid grid and mobile breakpoints, with no required JavaScript l
 
 ## Case challenges and client work
 
-The six “View case study” links open an in-page PDF.js 5.6.205 canvas viewer with Previous/Next, keyboard arrows, fit, zoom, and fullscreen controls. PDF.js and its worker are bundled locally and load on first use. The original PDFs are rendered directly. The three PowerPoint presentations have separate PDF exports for browser display, retaining the slide layouts, typography and imagery. Original PPTX/PDF files are untouched and included. PowerPoint animations are not played by the PDF viewer.
+The nine “View case study” links open an in-page PDF.js 5.6.205 canvas viewer with Previous/Next, keyboard arrows, fit, zoom, and fullscreen controls. PDF.js and its worker are bundled locally and load on first use. The original PDFs are rendered directly. The three PowerPoint presentations have separate PDF exports for browser display, retaining the slide layouts, typography and imagery. Original PPTX/PDF files are untouched and included. PowerPoint animations are not played by the PDF viewer. Case studies that have a working prototype (PhonePe, LinkedIn, Groww & Zerodha) show a “Try the prototype” link in the viewer toolbar; it is driven by `data-prototype-url` on the card’s “View case study” link. In the standalone `index.html` the three newest PDFs are not embedded; the viewer loads them from `dist/assets/case-studies/` on first click.
 
 Document bytes are loaded by local scripts so the viewer also works when `dist/index.html` is opened directly from disk. No document service, upload, API key, or backend is required. The standalone preview HTML embeds the page assets, documents and viewer in one file.
 

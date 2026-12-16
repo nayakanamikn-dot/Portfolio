@@ -25,5 +25,20 @@
   {
     "file": "uber.svg",
     "source": "https://cdn.jsdelivr.net/npm/simple-icons@14.11.0/icons/uber.svg"
+  },
+  {
+    "file": "phonepe.png",
+    "source": "Supplied case-study PDF: PhonePe a second pair of eyes for UPI transfers.pdf",
+    "note": "Cropped from the cover of the supplied case-study PDF."
+  },
+  {
+    "file": "linkedin.png",
+    "source": "Supplied case-study PDF: LinkedIn Top Choice for everyone, with a reason.pdf",
+    "note": "Cropped from the cover of the supplied case-study PDF."
+  },
+  {
+    "file": "groww-zerodha.png",
+    "source": "Supplied case-study PDF: Groww and Zerodha a loss limit F&O traders set before they trade.pdf",
+    "note": "Cropped from the cover of the supplied case-study PDF; the two logos are stacked, artwork unchanged."
   }
 ]

@@ -20,9 +20,9 @@ Google Fonts is the only optional online visual resource; system-font fallbacks 
 
 ## Added case-study and client assets
 
-- All six original case-study files are bundled unchanged in `dist/assets/case-studies/`. Descriptions summarize the supplied proposals.
+- All nine original case-study files are bundled unchanged in `dist/assets/case-studies/`. Descriptions summarize the supplied proposals.
 - Eight user-supplied client logos are proportionally fitted on white backgrounds; transparent margins were trimmed and web versions optimized. FusionTecZ uses CSS monochrome treatment for contrast.
-- Case-brand logos use the Logos catalog, Simple Icons, and official LodgIQ and Third Wave Coffee website assets. Exact source URLs appear in `dist/assets/case-logos/sources.json`.
+- Case-brand logos use the Logos catalog, Simple Icons, and official LodgIQ and Third Wave Coffee website assets. Exact source URLs appear in `dist/assets/case-logos/sources.json`. The PhonePe, LinkedIn and Groww/Zerodha logos are cropped from the covers of the supplied case-study PDFs.
 
 ## Document viewer
 
