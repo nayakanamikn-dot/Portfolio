@@ -421,3 +421,19 @@ body { margin:0; background:var(--an-black); }
 #anamika-portfolio .document-prototype .dp-short { display:none; }
 #anamika-portfolio #document-close { flex-shrink:0; }
 @media(max-width:600px) { #anamika-portfolio .document-prototype { gap:6px; margin-right:-4px; padding:7px 12px; font-size:13px; } #anamika-portfolio .document-prototype .dp-long { display:none; } #anamika-portfolio .document-prototype .dp-short { display:inline; } }
+/* Prototype overview tile: fills the empty slot beside the last case-study card and opens the prototype overview page. Its own class names, because every .case-view gets the PDF viewer's click handler. */
+#anamika-portfolio .case-hub { display:flex; flex-direction:column; min-width:0; padding:28px 30px 0; border:1px solid var(--an-black); background:var(--an-black); color:var(--an-cream); transition:background .25s,transform .25s,border-color .25s; }
+#anamika-portfolio .case-hub:hover { background:#232320; border-color:var(--an-orange); transform:translateY(-3px); }
+#anamika-portfolio .case-hub .case-card-top { min-height:76px; }
+#anamika-portfolio .case-hub .eyebrow { color:var(--an-orange); }
+#anamika-portfolio .case-hub .case-index { color:#a29d90; }
+#anamika-portfolio .case-hub h3 { color:var(--an-cream); font-size:clamp(25px,2.5vw,34px); font-weight:500; letter-spacing:-.04em; line-height:1.2; margin-bottom:16px; }
+#anamika-portfolio .case-hub h3 .serif { letter-spacing:-.035em; }
+#anamika-portfolio .case-hub .case-description { color:#c4beb0; }
+#anamika-portfolio .case-hub .case-category { color:#a29d90; }
+#anamika-portfolio .case-hub-go { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:auto; padding:17px 0; min-height:58px; border-top:1px solid rgba(241,236,223,.24); font-size:14px; font-weight:500; }
+#anamika-portfolio .case-hub-go>span:last-child { font-size:23px; transition:transform .2s; }
+#anamika-portfolio .case-hub:hover .case-hub-go>span:last-child { transform:translate(3px,-3px); }
+@media(max-width:760px) { #anamika-portfolio .case-hub { padding:25px 22px 0; } #anamika-portfolio .case-hub h3 { font-size:29px; } }
+@media(max-width:480px) { #anamika-portfolio .case-hub .case-card-top { min-height:68px; } }
+@media(prefers-reduced-motion:reduce) { #anamika-portfolio .case-hub:hover,#anamika-portfolio .case-hub:hover .case-hub-go>span:last-child { transform:none; } }
