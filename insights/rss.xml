@@ -70,5 +70,14 @@
       <category>AI pull requests code review</category>
       <description>GitHub’s Octoverse 2026 says agents started 40%+ of pull requests. Are human contributors waiting longer for review? How to measure it and what to do.</description>
     </item>
+    <item>
+      <title>How Much Does a Data Center Cost Before It Opens?</title>
+      <link>https://anamikanayak.vercel.app/insights/pjm-capacity-auction-data-centers</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/pjm-capacity-auction-data-centers</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>PJM capacity auction data centers</category>
+      <description>PJM’s monitor says data center demand added $6.27B to the 2028/29 auction. What forecast error costs ratepayers, ahead of December 22 results.</description>
+    </item>
   </channel>
 </rss>

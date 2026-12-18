@@ -86,3 +86,15 @@ Bar from 17% (March) to 40%+ (September) of pull requests started by agents
 **Supporting image brief**
 
 Queue illustration: agent PRs and a first-time contributor’s PR waiting for one reviewer
+
+## 08. How Much Does a Data Center Cost Before It Opens?
+
+Page: /insights/pjm-capacity-auction-data-centers (source: posts/08-pjm-capacity-auction-data-centers.md)
+
+**Hero image brief**
+
+Zone map shaded by forecast data center load, with the $325 cap marked
+
+**Supporting image brief**
+
+Table graphic: forecast versus realized load by zone, delayed scenarios highlighted
