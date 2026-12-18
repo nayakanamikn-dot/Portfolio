@@ -38,3 +38,15 @@ Waterfall from $0.88 to $0.14 per million tokens, bars for caching, open-weight 
 **Supporting image brief**
 
 Two prompt layouts side by side, stable block shaded as cached
+
+## 04. When Google Sells an AI Chip, Who Owns the Risk?
+
+Page: /insights/google-tpu-repurchase-guarantee (source: posts/04-google-tpu-repurchase-guarantee.md)
+
+**Hero image brief**
+
+Cash-flow diagram: sale, assignment, possible return, with undisclosed terms greyed out
+
+**Supporting image brief**
+
+Bar pair: $6.6B guarantee ceiling against $13.3B inventory

@@ -34,5 +34,14 @@
       <category>AI cost per task</category>
       <description>OpenRouter’s 2026 data shows token prices fell 84%, mostly from caching. Learn why cost per verified success matters more than price per token.</description>
     </item>
+    <item>
+      <title>When Google Sells an AI Chip, Who Owns the Risk?</title>
+      <link>https://anamikanayak.vercel.app/insights/google-tpu-repurchase-guarantee</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/google-tpu-repurchase-guarantee</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>Google TPU repurchase guarantee</category>
+      <description>Alphabet’s 10-Q shows up to $6.6B in TPU repurchase guarantees. What the clause means for buyers, financing and the custom AI chip market.</description>
+    </item>
   </channel>
 </rss>
