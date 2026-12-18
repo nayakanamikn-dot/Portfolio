@@ -1,0 +1,15 @@
+{
+  "name": "inside-my-insights-build",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Generator and checker for the Inside My Insights section. Vercel never runs this: the generated HTML under /insights is committed.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs",
+    "check:strict": "node check.mjs --strict"
+  },
+  "devDependencies": {
+    "markdown-it": "15.1.0"
+  }
+}

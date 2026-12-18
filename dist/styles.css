@@ -437,3 +437,10 @@ body { margin:0; background:var(--an-black); }
 @media(max-width:760px) { #anamika-portfolio .case-hub { padding:25px 22px 0; } #anamika-portfolio .case-hub h3 { font-size:29px; } }
 @media(max-width:480px) { #anamika-portfolio .case-hub .case-card-top { min-height:68px; } }
 @media(prefers-reduced-motion:reduce) { #anamika-portfolio .case-hub:hover,#anamika-portfolio .case-hub:hover .case-hub-go>span:last-child { transform:none; } }
+
+/* Inside My Insights: link in the main nav and the footer. The header nav is hidden below 481px (and all but its first link below 761px), so the footer always carries the link. */
+#anamika-portfolio .site-header nav a { white-space:nowrap; }
+#anamika-portfolio .site-footer .footer-link { font-size:12px; padding:12px 0; }
+#anamika-portfolio .site-footer .footer-link:hover { color:var(--an-orange); }
+/* Between 761px and 1100px the longer nav would squeeze the Let's talk button, so its spacing tightens there. */
+@media (min-width:761px) and (max-width:1100px) { #anamika-portfolio .site-header nav { gap:26px; margin-right:32px; } }

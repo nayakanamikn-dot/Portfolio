@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Inside My Insights</title>
+    <link>https://anamikanayak.vercel.app/insights</link>
+    <description>I take the AI and tech numbers everyone is quoting and ask what they really show, and how you would test them.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://anamikanayak.vercel.app/insights/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Salesforce’s AI Work Grew 80%, or 125%. What Did Customers Get?</title>
+      <link>https://anamikanayak.vercel.app/insights/salesforce-agentic-work-units-growth</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/salesforce-agentic-work-units-growth</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>Salesforce Agentic Work Units</category>
+      <description>Salesforce reported 7.2B Agentic Work Units in Q3 FY27. Here is why growth reads 80% or 125%, and how to measure AI support ROI per resolved case.</description>
+    </item>
+  </channel>
+</rss>

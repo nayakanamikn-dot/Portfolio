@@ -1,0 +1,60 @@
+{
+  "notes": [
+    {
+      "text": "People need more guidance OVER judgment",
+      "url": "https://substack.com/@anamikanayak/note/c-413827758",
+      "date": "2026-12-16"
+    },
+    {
+      "text": "In the absence of purpose, the capacity to create becomes the justification for creation, no matter whether value is added.",
+      "url": "https://substack.com/@anamikanayak/note/c-413782419",
+      "date": "2026-12-16"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Small Language Models Explained: SLM vs LLM in Under 4 Minutes",
+      "url": "https://www.youtube.com/watch?v=pdIeYmonTzU",
+      "duration": "3:45"
+    },
+    {
+      "title": "Mojo Language Explained: Is It Really 35,000x Faster Than Python?",
+      "url": "https://www.youtube.com/watch?v=FhcPVMamBI0",
+      "duration": "19:17"
+    },
+    {
+      "title": "Confused About APIs? Watch This.",
+      "url": "https://www.youtube.com/watch?v=4GXLvW27pZg",
+      "duration": "8:40"
+    },
+    {
+      "title": "The Supabase Mistake That Exposes Your Users’ Data (RLS Explained) -Explained for Non-Coders",
+      "url": "https://www.youtube.com/watch?v=y2Kj2aVgA08",
+      "duration": "4:20"
+    },
+    {
+      "title": "AI Writes 25% of Google's Code. Should You Learn Python?",
+      "url": "https://www.youtube.com/watch?v=cLJ9lIUHYv4",
+      "duration": "6:24"
+    },
+    {
+      "title": "19 Engineering Concepts Every Vibe Coder Should Know",
+      "url": "https://www.youtube.com/watch?v=YwPKMoeSGW0",
+      "duration": "35:33"
+    },
+    {
+      "title": "HTML, CSS, JavaScript & Python Explained With Biryani",
+      "url": "https://www.youtube.com/watch?v=0atHmA33jcs",
+      "duration": "4:19"
+    },
+    {
+      "title": "REA explained for non-coders: the AI that looks inside apps",
+      "url": "https://www.youtube.com/watch?v=CRR-ZawKjfw",
+      "duration": "7:43"
+    }
+  ],
+  "links": {
+    "substack": "https://substack.com/@anamikanayak",
+    "youtube": "https://www.youtube.com/@anamikanayak1/videos"
+  }
+}
