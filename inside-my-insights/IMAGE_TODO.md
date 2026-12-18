@@ -110,3 +110,15 @@ Three small parcels against one large box, same total spend label
 **Supporting image brief**
 
 Line of items sold growth in Brazil by quarter, with the June 2025 threshold change marked
+
+## 10. When Is a Lost AI Subscriber a Profitable Customer?
+
+Page: /insights/ai-app-churn-project-pricing (source: posts/10-ai-app-churn-project-pricing.md)
+
+**Hero image brief**
+
+Two curves: subscription retention decaying, project pass completions and repeat purchases stepping up
+
+**Supporting image brief**
+
+2x2 of jobs: episodic vs habitual, with résumé, photo restoration, language practice and work writing placed
