@@ -74,3 +74,15 @@ Stacked bar of one average trip: 3.05 pre-assignment miles, 1.18 pickup miles, t
 **Supporting image brief**
 
 Line of empty-mile share by quarter: 41.1% in Q2 to 47.9% in Q3 2026
+
+## 07. AI Agents Now Start 40% of GitHub Pull Requests. Are Human Contributors Waiting Longer?
+
+Page: /insights/ai-pull-requests-review-queue (source: posts/07-ai-pull-requests-review-queue.md)
+
+**Hero image brief**
+
+Bar from 17% (March) to 40%+ (September) of pull requests started by agents
+
+**Supporting image brief**
+
+Queue illustration: agent PRs and a first-time contributor’s PR waiting for one reviewer

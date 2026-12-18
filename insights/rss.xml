@@ -61,5 +61,14 @@
       <category>Waymo empty miles</category>
       <description>49% of Waymo’s September miles in California carried no passenger. What CPUC data says about deadhead miles, and whether they buy shorter waits.</description>
     </item>
+    <item>
+      <title>AI Agents Now Start 40% of GitHub Pull Requests. Are Human Contributors Waiting Longer?</title>
+      <link>https://anamikanayak.vercel.app/insights/ai-pull-requests-review-queue</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/ai-pull-requests-review-queue</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>AI pull requests code review</category>
+      <description>GitHub’s Octoverse 2026 says agents started 40%+ of pull requests. Are human contributors waiting longer for review? How to measure it and what to do.</description>
+    </item>
   </channel>
 </rss>
