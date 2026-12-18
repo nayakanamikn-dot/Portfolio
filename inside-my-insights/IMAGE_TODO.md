@@ -98,3 +98,15 @@ Zone map shaded by forecast data center load, with the $325 cap marked
 **Supporting image brief**
 
 Table graphic: forecast versus realized load by zone, delayed scenarios highlighted
+
+## 09. Did MercadoLibre’s Free Shipping Create New Demand or Split the Basket?
+
+Page: /insights/mercadolibre-free-shipping-basket-splitting (source: posts/09-mercadolibre-free-shipping-basket-splitting.md)
+
+**Hero image brief**
+
+Three small parcels against one large box, same total spend label
+
+**Supporting image brief**
+
+Line of items sold growth in Brazil by quarter, with the June 2025 threshold change marked
