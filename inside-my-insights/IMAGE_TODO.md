@@ -14,3 +14,15 @@ Two bars from the same 7.2B top, one labelled 125% (vs 3.2B), one 80% (vs 4.0B)
 **Supporting image brief**
 
 Scatter of tasks per case against cost per durable resolution
+
+## 02. ChatGPT Go After the Free Year: Why India’s Fourth Bill Matters More Than the First
+
+Page: /insights/chatgpt-go-india-renewal-fourth-bill (source: posts/02-chatgpt-go-india-renewal-fourth-bill.md)
+
+**Hero image brief**
+
+Path diagram: free year, discount, then full price, free tier or competing bundle
+
+**Supporting image brief**
+
+Phone screenshot mock-up of a subscription settings page with the renewal date highlighted
