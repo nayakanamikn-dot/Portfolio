@@ -110,6 +110,7 @@ const BLOCK_OK = new Set([
   'table_open', 'table_close', 'thead_open', 'thead_close', 'tbody_open', 'tbody_close', 'tr_open', 'tr_close', 'th_open', 'th_close', 'td_open', 'td_close',
 ]);
 const INLINE_OK = new Set(['text', 'softbreak', 'strong_open', 'strong_close', 'em_open', 'em_close', 'link_open', 'link_close']);
+const SHORT_CELL = 14; // table cells up to this many characters are kept on one line (class "nw")
 
 export function makeMarkdown() {
   // typographer off: quotes, dashes and ellipses stay exactly as written. html off: no raw HTML from the posts.
@@ -159,6 +160,8 @@ function prepare(tokens, file, lineOffset, postTitle) {
       }
     }
     if (t.type === 'table_open') t.meta = { label: `Table: ${currentH2 || postTitle}` };
+    // Short cells such as "4.0 billion" stay on one line; longer cells wrap as usual.
+    if ((t.type === 'td_open' || t.type === 'th_open') && tokens[i + 1]?.type === 'inline' && inlineText(tokens[i + 1]).length <= SHORT_CELL) t.attrJoin('class', 'nw');
     if (t.type === 'inline') {
       for (const c of t.children) {
         if (!INLINE_OK.has(c.type)) throw unsupported(t, `"${c.type}" inside a paragraph`);
