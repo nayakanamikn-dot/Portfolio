@@ -62,3 +62,15 @@ Three stat tiles: +91% AI visits, +72% conversion, +103% revenue per visit
 **Supporting image brief**
 
 Funnel splitting AI-referred buyers into new and repeat, with a question mark on the new branch
+
+## 06. Waymo’s Empty Miles May Be Buying Shorter Waits
+
+Page: /insights/waymo-empty-miles-deadhead (source: posts/06-waymo-empty-miles-deadhead.md)
+
+**Hero image brief**
+
+Stacked bar of one average trip: 3.05 pre-assignment miles, 1.18 pickup miles, then the paid ride
+
+**Supporting image brief**
+
+Line of empty-mile share by quarter: 41.1% in Q2 to 47.9% in Q3 2026
