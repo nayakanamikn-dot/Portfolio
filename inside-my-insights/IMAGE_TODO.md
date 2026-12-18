@@ -50,3 +50,15 @@ Cash-flow diagram: sale, assignment, possible return, with undisclosed terms gre
 **Supporting image brief**
 
 Bar pair: $6.6B guarantee ceiling against $13.3B inventory
+
+## 05. AI Shoppers Converted 72% Better on Cyber Monday. Who Convinced Them to Buy?
+
+Page: /insights/ai-shopping-conversion-incrementality (source: posts/05-ai-shopping-conversion-incrementality.md)
+
+**Hero image brief**
+
+Three stat tiles: +91% AI visits, +72% conversion, +103% revenue per visit
+
+**Supporting image brief**
+
+Funnel splitting AI-referred buyers into new and repeat, with a question mark on the new branch
