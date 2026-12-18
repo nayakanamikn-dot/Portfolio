@@ -26,3 +26,15 @@ Path diagram: free year, discount, then full price, free tier or competing bundl
 **Supporting image brief**
 
 Phone screenshot mock-up of a subscription settings page with the renewal date highlighted
+
+## 03. AI Tokens Got 84% Cheaper in 2026. Did Your AI Tasks Get Cheaper Too?
+
+Page: /insights/ai-cost-per-successful-task (source: posts/03-ai-cost-per-successful-task.md)
+
+**Hero image brief**
+
+Waterfall from $0.88 to $0.14 per million tokens, bars for caching, open-weight shift, input mix and new models
+
+**Supporting image brief**
+
+Two prompt layouts side by side, stable block shaded as cached
