@@ -108,7 +108,7 @@ function card(p, level) {
   <div class="case-card-top"><span class="insight-tag">${esc(p.primaryKeyword)}</span><span class="case-index" aria-hidden="true">${pad2(p.order)}</span></div>
   <h${level} class="insight-title">${esc(p.title)}</h${level}>
   <p class="case-description">${esc(p.description)}</p>
-  <p class="case-category insight-meta"><time datetime="${p.date}">${formatDate(p.date)}</time><span aria-hidden="true"> · </span><span>${p.minutes} min read</span></p>
+  <p class="case-category insight-meta">${p.date ? `<time datetime="${p.date}">${formatDate(p.date)}</time><span aria-hidden="true"> · </span>` : ''}<span>${p.minutes} min read</span></p>
   <span class="insight-go"><span>Read the post</span><span aria-hidden="true">→</span></span>
 </a>`;
 }
@@ -192,8 +192,7 @@ function postJsonLd(post) {
         '@id': `${post.url}#article`,
         headline: post.title,
         description: post.description,
-        datePublished: post.date,
-        dateModified: post.updated,
+        ...(post.date ? { datePublished: post.date, dateModified: post.updated } : {}),
         author: { '@type': 'Person', name: AUTHOR, url: `${SITE}/` },
         mainEntityOfPage: { '@type': 'WebPage', '@id': post.url },
         url: post.url,
@@ -225,9 +224,11 @@ export function renderPost(post, ctx) {
   const next = ctx.byOrder.get(post.order + 1);
   const related = post.related.map((slug) => ctx.bySlug.get(slug)).filter(Boolean); // posts that are not built yet are skipped
   const updated =
-    post.updated !== post.date
+    post.date && post.updated !== post.date
       ? `<span aria-hidden="true"> · </span><span>Updated <time datetime="${post.updated}">${formatDate(post.updated)}</time></span>`
       : '';
+  const dated = post.date ? `<span aria-hidden="true"> · </span><time datetime="${post.date}">${formatDate(post.date)}</time>` : '';
+  const note = post.note ? `<span aria-hidden="true"> · </span><span class="byline-note">${esc(post.note)}</span>` : '';
   const toc = post.toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join('\n        ');
 
   let keepReading = '';
@@ -262,7 +263,7 @@ ${related.map((p) => `<li>${card(p, 3)}</li>`).join('\n')}
           </ol></nav>
           <p class="eyebrow hero-eyebrow"><span class="tiny-line"></span><span class="insight-kicker">${esc(post.primaryKeyword)}</span></p>
           <h1 id="post-title">${esc(post.title)}</h1>
-          <p class="byline"><span>By ${AUTHOR}</span><span aria-hidden="true"> · </span><time datetime="${post.date}">${formatDate(post.date)}</time><span aria-hidden="true"> · </span><span>${post.minutes} min read</span>${updated}</p>
+          <p class="byline"><span>By ${AUTHOR}</span>${dated}<span aria-hidden="true"> · </span><span>${post.minutes} min read</span>${updated}${note}</p>
         </header>
         <div class="insight-body light-section">
           <div class="wrap insight-layout">
@@ -294,10 +295,9 @@ ${post.bodyHtml}            </div>
       path: post.path,
       ogType: 'article',
       ogTitle: post.title,
-      extraMeta: [
-        `<meta property="article:published_time" content="${post.date}">`,
-        `<meta property="article:modified_time" content="${post.updated}">`,
-      ],
+      extraMeta: post.date
+        ? [`<meta property="article:published_time" content="${post.date}">`, `<meta property="article:modified_time" content="${post.updated}">`]
+        : [],
       jsonLd: jsonLdScript(postJsonLd(post)),
     }),
     current: 'post',
@@ -307,29 +307,31 @@ ${post.bodyHtml}            </div>
 
 // ---------------------------------------------------------------- feeds and helper files
 export function renderRss(ctx) {
+  // Newest first. Posts without a date were added after the dated ones, so they lead, in their own order.
+  const key = (p) => p.date || '9999-12-31';
   const items = [...ctx.posts]
-    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.order - b.order))
+    .sort((a, b) => (key(a) < key(b) ? 1 : key(a) > key(b) ? -1 : a.order - b.order))
     .map(
       (p) => `    <item>
       <title>${xmlEsc(p.title)}</title>
       <link>${p.url}</link>
-      <guid isPermaLink="true">${p.url}</guid>
-      <pubDate>${rfc822(p.date)}</pubDate>
+      <guid isPermaLink="true">${p.url}</guid>${p.date ? `
+      <pubDate>${rfc822(p.date)}</pubDate>` : ''}
       <dc:creator>${AUTHOR}</dc:creator>
       <category>${xmlEsc(p.primaryKeyword)}</category>
       <description>${xmlEsc(p.description)}</description>
     </item>`,
     )
     .join('\n');
-  const last = ctx.posts.reduce((m, p) => (p.updated > m ? p.updated : m), ctx.posts[0].updated);
+  const last = latestUpdate(ctx.posts);
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>${SECTION_TITLE}</title>
     <link>${SITE}${SECTION_PATH}</link>
     <description>${xmlEsc(INDEX_DESCRIPTION)}</description>
-    <language>en</language>
-    <lastBuildDate>${rfc822(last)}</lastBuildDate>
+    <language>en</language>${last ? `
+    <lastBuildDate>${rfc822(last)}</lastBuildDate>` : ''}
     <atom:link href="${SITE}${SECTION_PATH}/rss.xml" rel="self" type="application/rss+xml"/>
 ${items}
   </channel>
@@ -337,12 +339,16 @@ ${items}
 `;
 }
 
+// The most recent "updated" date among the posts that have dates, or null when none do.
+const latestUpdate = (posts) => posts.reduce((m, p) => (p.updated && (!m || p.updated > m) ? p.updated : m), null);
+
 export function renderSitemap(ctx) {
-  const last = ctx.posts.reduce((m, p) => (p.updated > m ? p.updated : m), ctx.posts[0].updated);
+  const last = latestUpdate(ctx.posts);
+  const lastmod = (d) => (d ? `<lastmod>${d}</lastmod>` : '');
   const urls = [
     `  <url><loc>${SITE}/</loc></url>`,
-    `  <url><loc>${SITE}${SECTION_PATH}</loc><lastmod>${last}</lastmod></url>`,
-    ...ctx.posts.map((p) => `  <url><loc>${p.url}</loc><lastmod>${p.updated}</lastmod></url>`),
+    `  <url><loc>${SITE}${SECTION_PATH}</loc>${lastmod(last)}</url>`,
+    ...ctx.posts.map((p) => `  <url><loc>${p.url}</loc>${lastmod(p.updated)}</url>`),
   ];
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -367,11 +373,11 @@ Page: ${p.path} (source: posts/${p.file})
 
 **Hero image brief**
 
-${p.heroImageBrief}
+${p.heroImageBrief || 'No brief yet.'}
 
 **Supporting image brief**
 
-${p.supportingImageBrief}
+${p.supportingImageBrief || 'No brief yet.'}
 `,
     )
     .join('\n');

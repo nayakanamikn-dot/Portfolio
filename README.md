@@ -77,7 +77,7 @@ Commit the generated files together with the Markdown. `npm run check` fails whe
 
 ### Add a post
 
-1. Copy a file in `inside-my-insights/posts/`, rename it `NN-slug.md`, then edit the front matter and the text. Front matter is `key: value` lines between two `---` lines, and every value is JSON (strings in double quotes, lists in square brackets). Required keys: `title`, `seoTitle`, `description`, `slug`, `order`, `date`, `updated`, `author`, `primaryKeyword`, `keywords`, `searchIntent`, `schema`, `related` (exactly three slugs), `heroImageBrief`, `supportingImageBrief`.
+1. Copy a file in `inside-my-insights/posts/`, rename it `NN-slug.md`, then edit the front matter and the text. Front matter is `key: value` lines between two `---` lines, and every value is JSON (strings in double quotes, lists in square brackets). Required keys: `title`, `seoTitle`, `description`, `slug`, `order`, `author`, `primaryKeyword`, `keywords`, `searchIntent`, `schema`, `related` (exactly three slugs). Optional keys: `date` and `updated` (give both, or leave both out and the post shows no date anywhere: cards, byline, structured data, RSS, sitemap), `heroImageBrief` and `supportingImageBrief`, and `note`, a short line shown at the end of the byline (posts 11 to 20 use it for how money was converted).
 2. Body: `##` for sections, `###` for FAQ questions under `## FAQ`, and a `## Sources` section. Supported Markdown is paragraphs, bullet and numbered lists, one kind of table, quotes (shown as a callout), bold, italic and links that start with `https://` or are `/insights/<slug>`. Anything else stops the build and names the file and line.
 3. Run `npm run build` and `npm run check`, then commit.
 

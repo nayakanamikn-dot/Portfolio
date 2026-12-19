@@ -65,8 +65,11 @@ export function parseArgs(argv) {
 const FIELDS = {
   title: 'string', seoTitle: 'string', description: 'string', slug: 'slug', order: 'integer', date: 'date', updated: 'date', author: 'string',
   primaryKeyword: 'string', keywords: 'strings', searchIntent: 'string', schema: 'string', related: 'strings',
-  heroImageBrief: 'string', supportingImageBrief: 'string',
+  heroImageBrief: 'string', supportingImageBrief: 'string', note: 'string',
 };
+// A post may leave these out. Without "date" and "updated" it shows no date anywhere (cards, byline, structured data, feed, sitemap).
+// "note" is a short line shown in the byline, such as how money was converted.
+const OPTIONAL = new Set(['date', 'updated', 'heroImageBrief', 'supportingImageBrief', 'note']);
 const isRealDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
 
 function parseFrontMatter(raw, file) {
@@ -97,8 +100,13 @@ function parseFrontMatter(raw, file) {
       Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'string' && x.trim() !== '');
     if (!ok) throw fail(file, at, `"${key}" has the wrong kind of value (expected ${kind === 'date' ? 'a date like "2026-12-18"' : kind}).`);
   });
-  for (const key of Object.keys(FIELDS)) if (!(key in data)) throw fail(file, 1, `Front matter field "${key}" is missing.`);
-  if (data.updated < data.date) throw fail(file, 1, '"updated" cannot be earlier than "date".');
+  for (const key of Object.keys(FIELDS)) {
+    if (key in data) continue;
+    if (!OPTIONAL.has(key)) throw fail(file, 1, `Front matter field "${key}" is missing.`);
+    data[key] = null;
+  }
+  if ((data.date === null) !== (data.updated === null)) throw fail(file, 1, '"date" and "updated" go together: give both, or leave both out for a post without dates.');
+  if (data.date !== null && data.updated < data.date) throw fail(file, 1, '"updated" cannot be earlier than "date".');
   return { data, body: raw.slice(m[0].length), lineOffset: lines.length + 3 }; // file line of body line 0 is lines.length + 3
 }
 

@@ -264,7 +264,8 @@ section('Titles, descriptions and the index page', () => {
     if (!c) return;
     if (c.attrs.href !== p.path) err(rel, `card ${i + 1} links to ${c.attrs.href}, expected ${p.path}`);
     const t = squash(textOf(c));
-    for (const part of [p.title, p.description, formatDate(p.date), `${p.minutes} min read`, p.primaryKeyword]) if (!t.includes(part)) err(rel, `card ${i + 1} is missing: ${part}`);
+    for (const part of [p.title, p.description, ...(p.date ? [formatDate(p.date)] : []), `${p.minutes} min read`, p.primaryKeyword]) if (!t.includes(part)) err(rel, `card ${i + 1} is missing: ${part}`);
+    if (!p.date && first(c, (e) => e.tag === 'time')) err(rel, `card ${i + 1} shows a date, but the post has none`);
   });
   const label = squash(textOf(first(doc, (e) => hasClass(e, 'hero-eyebrow'))));
   if (label !== `${posts.length} ${posts.length === 1 ? 'POST' : 'POSTS'}`) err(rel, `post count label reads "${label}"`);
@@ -297,8 +298,12 @@ section('Posts: head, header, text, structure', () => {
     if (metaContent(doc, 'name', 'twitter:card') !== 'summary') at('twitter:card missing');
     if (metaContent(doc, 'name', 'twitter:title') !== p.title) at('twitter:title is not the title');
     if (metaContent(doc, 'name', 'twitter:description') !== p.description) at('twitter:description is not description');
-    if (metaContent(doc, 'property', 'article:published_time') !== p.date) at('article:published_time is wrong');
-    if (metaContent(doc, 'property', 'article:modified_time') !== p.updated) at('article:modified_time is wrong');
+    if (p.date) {
+      if (metaContent(doc, 'property', 'article:published_time') !== p.date) at('article:published_time is wrong');
+      if (metaContent(doc, 'property', 'article:modified_time') !== p.updated) at('article:modified_time is wrong');
+    } else if (metaContent(doc, 'property', 'article:published_time') || metaContent(doc, 'property', 'article:modified_time')) {
+      at('the post has no date, but the head carries article:published_time or article:modified_time');
+    }
     if (metaContent(doc, 'name', 'author') !== AUTHOR) at('author meta is wrong');
     if (p.seoTitle.length > 60) warn(rel, `seoTitle is ${p.seoTitle.length} characters (Google usually shows about 60)`);
     if (p.description.length > 160) warn(rel, `description is ${p.description.length} characters (Google usually shows about 155)`);
@@ -306,7 +311,8 @@ section('Posts: head, header, text, structure', () => {
     const h1 = squash(textOf(first(doc, (e) => e.tag === 'h1')));
     if (h1 !== p.title) at(`<h1> reads "${h1}", expected the title`);
     const byline = squash(textOf(first(doc, (e) => hasClass(e, 'byline'))));
-    for (const part of [AUTHOR, formatDate(p.date), `${p.minutes} min read`]) if (!byline.includes(part)) at(`byline is missing "${part}"`);
+    for (const part of [AUTHOR, ...(p.date ? [formatDate(p.date)] : []), `${p.minutes} min read`, ...(p.note ? [p.note] : [])]) if (!byline.includes(part)) at(`byline is missing "${part}"`);
+    if (!p.date && first(first(doc, (e) => hasClass(e, 'byline')) || { children: [] }, (e) => e.tag === 'time')) at('byline shows a date, but the post has none');
     const crumbs = byTag(first(doc, (e) => e.tag === 'nav' && e.attrs['aria-label'] === 'Breadcrumb') || { children: [] }, 'li');
     const wantCrumbs = [['Home', '/'], [SECTION_TITLE, SECTION_PATH], [p.title, null]];
     if (crumbs.length !== 3) at(`breadcrumb has ${crumbs.length} items`);
@@ -365,7 +371,7 @@ section('Posts: head, header, text, structure', () => {
     // no images yet, and the briefs never appear
     if (byTag(doc, 'img').length) at('a post page has an image, but the section is typographic only for now');
     const fullText = squash(textOf(doc));
-    for (const brief of [p.heroImageBrief, p.supportingImageBrief]) if (fullText.includes(brief.slice(0, 60))) at('an image brief is rendered on the page');
+    for (const brief of [p.heroImageBrief, p.supportingImageBrief].filter(Boolean)) if (fullText.includes(brief.slice(0, 60))) at('an image brief is rendered on the page');
     // closing call to action
     const cta = first(doc, (e) => e.tag === 'section' && hasClass(e, 'insight-cta'));
     const ctaLink = cta ? first(cta, (e) => e.tag === 'a') : null;
@@ -415,8 +421,12 @@ section('Structured data (JSON-LD)', () => {
     if (a) {
       if (a.headline !== p.title) err(rel, 'Article.headline is not the title');
       if (a.description !== p.description) err(rel, 'Article.description is not the description');
-      if (a.datePublished !== p.date || a.dateModified !== p.updated) err(rel, 'Article dates are wrong');
-      if (a.dateModified < a.datePublished) err(rel, 'dateModified is earlier than datePublished');
+      if (p.date) {
+        if (a.datePublished !== p.date || a.dateModified !== p.updated) err(rel, 'Article dates are wrong');
+        if (a.dateModified < a.datePublished) err(rel, 'dateModified is earlier than datePublished');
+      } else if ('datePublished' in a || 'dateModified' in a) {
+        err(rel, 'the post has no date, but its Article carries datePublished or dateModified');
+      }
       if (a.author?.name !== AUTHOR) err(rel, 'Article.author.name is wrong');
       if (a.mainEntityOfPage?.['@id'] !== p.url) err(rel, 'Article.mainEntityOfPage is not the canonical URL');
     }
@@ -518,7 +528,8 @@ section('Sitemap, robots.txt and RSS', () => {
       const get = (t) => textOf(first(it, (e) => e.tag === t) || { type: 'text', text: '' }).trim();
       const post = posts.find((p) => p.url === get('link'));
       if (!post) err('insights/rss.xml', `item links to ${get('link')}`);
-      else if (get('guid') !== post.url || get('title') !== post.title || Number.isNaN(Date.parse(get('pubDate')))) err('insights/rss.xml', `item for ${post.slug} is incomplete`);
+      else if (get('guid') !== post.url || get('title') !== post.title) err('insights/rss.xml', `item for ${post.slug} is incomplete`);
+      else if (post.date ? Number.isNaN(Date.parse(get('pubDate'))) : get('pubDate') !== '') err('insights/rss.xml', `item for ${post.slug} has a wrong pubDate (posts without a date have none)`);
     }
     if (!first(doc, (e) => e.tag === 'atom:link' && e.attrs.href === `${SITE}${SECTION_PATH}/rss.xml`)) err('insights/rss.xml', 'missing atom:link self reference');
   }
