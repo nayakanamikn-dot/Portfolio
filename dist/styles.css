@@ -444,3 +444,8 @@ body { margin:0; background:var(--an-black); }
 #anamika-portfolio .site-footer .footer-link:hover { color:var(--an-orange); }
 /* Between 761px and 1100px the longer nav would squeeze the Let's talk button, so its spacing tightens there. */
 @media (min-width:761px) and (max-width:1100px) { #anamika-portfolio .site-header nav { gap:26px; margin-right:32px; } }
+
+/* Social profile links shown as logos */
+#anamika-portfolio .social-links.social-icons { flex-direction:row; flex-wrap:wrap; gap:12px; }
+#anamika-portfolio .social-links.social-icons a { display:inline-flex; align-items:center; justify-content:center; width:44px; height:44px; padding:0; border:1px solid #17171577; border-radius:50%; }
+#anamika-portfolio .social-links.social-icons svg { display:block; width:19px; height:19px; fill:currentColor; }
