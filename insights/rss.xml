@@ -8,6 +8,86 @@
     <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://anamikanayak.vercel.app/insights/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>How Canva Grew: Templates, SEO and the Free Plan Behind a ₹37,200 Crore Business</title>
+      <link>https://anamikanayak.vercel.app/insights/canva-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/canva-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>canva growth strategy</category>
+      <description>How Canva grew to 265 million monthly users: the Fusion Books test, template pages that rank in Google, a free plan that converts, and the AI shift now testing all three.</description>
+    </item>
+    <item>
+      <title>Airbnb’s Growth Story: The Things That Didn’t Scale, and the One Hack That Gets Too Much Credit</title>
+      <link>https://anamikanayak.vercel.app/insights/airbnb-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/airbnb-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>airbnb growth strategy</category>
+      <description>How Airbnb grew from air mattresses to ₹2.58 lakh crore in quarterly bookings: cereal boxes, door-to-door photography, the Craigslist bot, and what is driving its 2026 growth.</description>
+    </item>
+    <item>
+      <title>How Duolingo Turned a Streak Counter Into 64.9 Million Daily Learners</title>
+      <link>https://anamikanayak.vercel.app/insights/duolingo-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/duolingo-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>duolingo growth strategy</category>
+      <description>How Duolingo grew daily users 29% in 2026: the streak, the free-first bet, its testing machine, the AI-first backlash, and why paid subscribers are growing more slowly.</description>
+    </item>
+    <item>
+      <title>How Figma Won Design: Multiplayer, Free Viewers and the Deal That Fell Apart</title>
+      <link>https://anamikanayak.vercel.app/insights/figma-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/figma-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>figma growth strategy</category>
+      <description>How Figma beat desktop design tools from the browser: four years of building, multiplayer editing, free viewer seats, the failed Adobe deal, its IPO and the 2026 AI cost question.</description>
+    </item>
+    <item>
+      <title>Notion’s Comeback: From Nearly Shutting Down to 100 Million Users</title>
+      <link>https://anamikanayak.vercel.app/insights/notion-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/notion-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>notion growth strategy</category>
+      <description>How Notion survived 2015, rebuilt in Kyoto, grew through templates and community instead of ads, and why its low revenue per user explains the 2026 push into AI agents and credits.</description>
+    </item>
+    <item>
+      <title>Stripe’s Growth Strategy: Why Seven Lines of Code Was Only the Wedge</title>
+      <link>https://anamikanayak.vercel.app/insights/stripe-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/stripe-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>stripe growth strategy</category>
+      <description>How Stripe won developers with a simple payments API and the Collison installation, then built a suite that processed ₹176.7 lakh crore in 2025 and now forms a quarter of new Delaware companies.</description>
+    </item>
+    <item>
+      <title>How Cursor Reached ₹37,200 Crore in Annual Revenue in About Three Years</title>
+      <link>https://anamikanayak.vercel.app/insights/cursor-ai-growth</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/cursor-ai-growth</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>cursor ai growth</category>
+      <description>How Cursor, the AI code editor from Anysphere, went from ₹9.3 crore to ₹37,200 crore in annualised revenue, why it forked VS Code, how it moved into enterprise, and why it sold to SpaceX.</description>
+    </item>
+    <item>
+      <title>Calendly’s Viral Loop: How Every Booking Link Became a Free Demo</title>
+      <link>https://anamikanayak.vercel.app/insights/calendly-growth-strategy</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/calendly-growth-strategy</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>calendly growth strategy</category>
+      <description>How Calendly grew with almost no marketing: a booking link that shows the product to every invitee, an unexpected first market of teachers, years of bootstrapping, and the risk of being easy to copy.</description>
+    </item>
+    <item>
+      <title>Zerodha’s Business Model: How India’s Most Profitable Broker Grew Without Ads</title>
+      <link>https://anamikanayak.vercel.app/insights/zerodha-business-model</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/zerodha-business-model</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>zerodha business model</category>
+      <description>How Zerodha grew from 60,000 accounts to India’s most profitable broker with zero ad spend: flat fees, free delivery trades, Varsity, and what FY26’s flat revenue and lost clients reveal.</description>
+    </item>
+    <item>
+      <title>Atlassian Without a Sales Team: How Jira Sold Itself, and Why That Changed</title>
+      <link>https://anamikanayak.vercel.app/insights/atlassian-business-model</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/atlassian-business-model</guid>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>atlassian business model</category>
+      <description>How Atlassian sold Jira and Confluence without a traditional sales team, why low prices and self-serve buying worked, and what its ₹61,120 crore FY26 and the 2029 Data Center end of life say about the model’s limits.</description>
+    </item>
+    <item>
       <title>Salesforce’s AI Work Grew 80%, or 125%. What Did Customers Get?</title>
       <link>https://anamikanayak.vercel.app/insights/salesforce-agentic-work-units-growth</link>
       <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/salesforce-agentic-work-units-growth</guid>

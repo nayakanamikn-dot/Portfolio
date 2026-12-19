@@ -122,3 +122,123 @@ Two curves: subscription retention decaying, project pass completions and repeat
 **Supporting image brief**
 
 2x2 of jobs: episodic vs habitual, with résumé, photo restoration, language practice and work writing placed
+
+## 11. How Canva Grew: Templates, SEO and the Free Plan Behind a ₹37,200 Crore Business
+
+Page: /insights/canva-growth-strategy (source: posts/11-canva-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 12. Airbnb’s Growth Story: The Things That Didn’t Scale, and the One Hack That Gets Too Much Credit
+
+Page: /insights/airbnb-growth-strategy (source: posts/12-airbnb-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 13. How Duolingo Turned a Streak Counter Into 64.9 Million Daily Learners
+
+Page: /insights/duolingo-growth-strategy (source: posts/13-duolingo-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 14. How Figma Won Design: Multiplayer, Free Viewers and the Deal That Fell Apart
+
+Page: /insights/figma-growth-strategy (source: posts/14-figma-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 15. Notion’s Comeback: From Nearly Shutting Down to 100 Million Users
+
+Page: /insights/notion-growth-strategy (source: posts/15-notion-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 16. Stripe’s Growth Strategy: Why Seven Lines of Code Was Only the Wedge
+
+Page: /insights/stripe-growth-strategy (source: posts/16-stripe-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 17. How Cursor Reached ₹37,200 Crore in Annual Revenue in About Three Years
+
+Page: /insights/cursor-ai-growth (source: posts/17-cursor-ai-growth.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 18. Calendly’s Viral Loop: How Every Booking Link Became a Free Demo
+
+Page: /insights/calendly-growth-strategy (source: posts/18-calendly-growth-strategy.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 19. Zerodha’s Business Model: How India’s Most Profitable Broker Grew Without Ads
+
+Page: /insights/zerodha-business-model (source: posts/19-zerodha-business-model.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
+
+## 20. Atlassian Without a Sales Team: How Jira Sold Itself, and Why That Changed
+
+Page: /insights/atlassian-business-model (source: posts/20-atlassian-business-model.md)
+
+**Hero image brief**
+
+No brief yet.
+
+**Supporting image brief**
+
+No brief yet.
