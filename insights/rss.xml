@@ -5,7 +5,7 @@
     <link>https://anamikanayak.vercel.app/insights</link>
     <description>I take the AI and tech numbers everyone is quoting and ask what they really show, and how you would test them.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://anamikanayak.vercel.app/insights/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>How Canva Grew: Templates, SEO and the Free Plan Behind a $4 Billion Business</title>
@@ -86,6 +86,96 @@
       <dc:creator>Anamika Nayak</dc:creator>
       <category>atlassian business model</category>
       <description>How Atlassian sold Jira and Confluence without a traditional sales team, why low prices and self-serve buying worked, and what its $6.57 billion FY26 and the 2029 Data Center end of life say about the model’s limits.</description>
+    </item>
+    <item>
+      <title>Google’s $1 Billion Lesson: An AI Feature You Can’t Switch Off Is a Product Risk</title>
+      <link>https://anamikanayak.vercel.app/insights/google-ai-default-on-consent</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/google-ai-default-on-consent</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>default-on AI features</category>
+      <description>Google will pay $1 billion and let schools turn off AI in Search. What the FTC case teaches product teams about default-on AI features and consent.</description>
+    </item>
+    <item>
+      <title>Will Product Managers Disappear by 2030? What Two 2026 Surveys Actually Show</title>
+      <link>https://anamikanayak.vercel.app/insights/product-manager-role-2030</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/product-manager-role-2030</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>future of product management AI</category>
+      <description>A CPO report says the PM role will be obsolete by 2030. A survey of 677 PMs shows a 33-point gap between AI productivity and outcomes. What both mean.</description>
+    </item>
+    <item>
+      <title>Fewer Websites Block ChatGPT Agents Now. Is Your Product Ready for Visitors That Aren’t People?</title>
+      <link>https://anamikanayak.vercel.app/insights/chatgpt-agents-website-access</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/chatgpt-agents-website-access</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>AI agents website access</category>
+      <description>OpenAI says blocking of its ChatGPT agents fell by more than half on top sites. What verified agent traffic means for funnels, checkout and product teams.</description>
+    </item>
+    <item>
+      <title>Where Should an AI Agent Stop and Ask? Confirmation Design in Gemini Agent and ChatGPT Skydive</title>
+      <link>https://anamikanayak.vercel.app/insights/ai-agent-confirmation-design</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/ai-agent-confirmation-design</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>AI agent human in the loop</category>
+      <description>Gemini Agent and ChatGPT Skydive both pause before risky actions. A new study shows why prompt warnings fail and hard tool gates work. A guide for AI PMs.</description>
+    </item>
+    <item>
+      <title>Google’s Gemini Titanium Found 140 Unknown Chrome Bugs. The Hard Part Is Now Patching Them</title>
+      <link>https://anamikanayak.vercel.app/insights/gemini-titanium-ai-vulnerability-discovery</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/gemini-titanium-ai-vulnerability-discovery</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>AI vulnerability discovery</category>
+      <description>Google says Gemini Titanium found 140 unknown Chrome vulnerabilities. Why cheap AI bug discovery shifts the bottleneck to patching, and what teams should do.</description>
+    </item>
+    <item>
+      <title>A 27-Billion-Parameter Assistant in 6GB: What Local AI Models Change for Product Teams</title>
+      <link>https://anamikanayak.vercel.app/insights/local-6gb-assistant-model</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/local-6gb-assistant-model</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>local AI model</category>
+      <description>Loyal compressed a 27B-parameter assistant to a 6.16GB download that matches its base model on tool-use tests. When local AI makes sense, and its trade-offs.</description>
+    </item>
+    <item>
+      <title>Why Adobe Added an Off Switch for Generative AI, Even Though Users Love It</title>
+      <link>https://anamikanayak.vercel.app/insights/adobe-generative-ai-off-switch</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/adobe-generative-ai-off-switch</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>Adobe turn off generative AI</category>
+      <description>Generative Fill is a top-five Photoshop feature, yet Adobe now lets users turn generative AI off. What the decision shows about AI product trust and segments.</description>
+    </item>
+    <item>
+      <title>Why HeyGen Gave Away a Video Editor Built for AI Agents</title>
+      <link>https://anamikanayak.vercel.app/insights/heygen-hyperframes-open-source-video</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/heygen-hyperframes-open-source-video</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>HeyGen HyperFrames</category>
+      <description>HeyGen open-sourced HyperFrames, which defines video as HTML so coding agents can edit it. A case study in open-core distribution when agents are the users.</description>
+    </item>
+    <item>
+      <title>An AI Agent Can Now Work for 24 Hours. Who Manages the Project?</title>
+      <link>https://anamikanayak.vercel.app/insights/persistent-ai-agents-project-management</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/persistent-ai-agents-project-management</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>long-running AI agents</category>
+      <description>OpenAI’s Persistent mode lets GPT-6.3 Astra work for hours or a day. Why long agent runs need scope, budgets, checkpoints and stop rules, like any project.</description>
+    </item>
+    <item>
+      <title>AI Hasn’t Moved Unemployment Yet. The Changes Are Happening Underneath</title>
+      <link>https://anamikanayak.vercel.app/insights/anthropic-economic-index-ai-jobs-december-2026</link>
+      <guid isPermaLink="true">https://anamikanayak.vercel.app/insights/anthropic-economic-index-ai-jobs-december-2026</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Anamika Nayak</dc:creator>
+      <category>AI impact on jobs</category>
+      <description>Anthropic’s December 2026 Economic Index finds no visible AI effect on US unemployment or pay, but signs in productivity, hiring and student choices.</description>
     </item>
     <item>
       <title>Salesforce’s AI Work Grew 80%, or 125%. What Did Customers Get?</title>
