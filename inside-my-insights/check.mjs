@@ -675,6 +675,9 @@ section('Money in US dollars only (no rupee sign)', () => {
     const i = text.indexOf(RUPEE);
     if (i >= 0) err(rel, `has a rupee sign: "...${text.slice(Math.max(0, i - 40), i + 20).replace(/\s+/g, ' ')}..." Show the amount in US dollars.`);
     else if (words && /(?<![\w/+])(?:INR|Rs\.?)\s?\d/.test(text)) err(rel, 'has a rupee amount written as INR or Rs. Show the amount in US dollars.');
+    // Counts too: thousands and millions, not lakh and crore (10 lakh is 1 million, 1 crore is 10 million).
+    const m = words ? /\d\s?(?:lakh|crore)s?\b/i.exec(text) : null;
+    if (m) err(rel, `writes a number in lakh or crore: "...${text.slice(Math.max(0, m.index - 30), m.index + 20).replace(/\s+/g, ' ')}..." Use thousands or millions.`);
   };
   for (const f of readdirSync(opts.posts).filter((f) => f.endsWith('.md'))) look(`posts/${f}`, readFileSync(join(opts.posts, f), 'utf8'), true);
   for (const [rel, content] of files) look(rel, content, true);

@@ -17,7 +17,7 @@ infographicAlt: "Infographic with the Zerodha logo. Zerodha key numbers. Net pro
 
 “It took us five years to get to our first 60,000 accounts until we went zero brokerage,” Nithin Kamath told Entrepreneur India. Zerodha opened in 2010 with a cheap flat fee, a decent product and almost no customers. In December 2015 it stopped charging brokerage on equity delivery trades. Within a few years it was India’s largest broker.
 
-In FY26 Zerodha earned $461 million in profit, without having spent on advertising for most of its life. It also lost close to 10 lakh active clients that year while its rival Groww kept growing. Both facts come from the same business model, and this piece explains how.
+In FY26 Zerodha earned $461 million in profit, without having spent on advertising for most of its life. It also lost close to 1 million active clients that year while its rival Groww kept growing. Both facts come from the same business model, and this piece explains how.
 
 ## Zerodha key numbers
 
@@ -26,8 +26,8 @@ In FY26 Zerodha earned $461 million in profit, without having spent on advertisi
 | Net profit | $461 million (up about 1.2%) | FY26 (April 2025 to March 2026) | Nithin Kamath, via Entrackr |
 | Revenue | roughly flat at about the FY25 level of $951 million | FY26 | Nithin Kamath, via Inc42 |
 | Assets held by customers | $97.3 billion | FY26 | Inc42 |
-| NSE active clients | 68.94 lakh (down 9.95 lakh) | End of FY26 | NSE data, via Moneycontrol |
-| Groww NSE active clients | 1.31 crore | July 2026 | NSE data, via Inc42 |
+| NSE active clients | 6.894 million (down 995,000) | End of FY26 | NSE data, via Moneycontrol |
+| Groww NSE active clients | 13.1 million | July 2026 | NSE data, via Inc42 |
 | Accounts in the first five years | about 60,000 | 2010 to 2015 | Nithin Kamath, Entrepreneur India |
 | Advertising spend | none for most of its history | 2010 onward | Company, via Entrepreneur India |
 
@@ -41,7 +41,7 @@ Their first idea was a flat fee: $0.22 per executed order, or 0.1% if lower, wha
 
 Zerodha stopped charging brokerage on equity delivery trades, the ones where investors buy shares and hold them, in December 2015, becoming the first Indian broker to do so. Kamath has said Zerodha was not making much money from those investors anyway. Dropping the fee earned press coverage and word of mouth, and growth took off.
 
-Kamath described it as the moment “the virality hit for the first time.” The logic is worth spelling out: Zerodha gave away the product that earned it little (long-term investing) to attract people, while keeping fees on the product that earned it most (frequent trading in intraday and futures and options). Free delivery trades became the advertisement. Zerodha went from about 70,000 customers in 2016 to around 1 crore by 2022, according to YourStory.
+Kamath described it as the moment “the virality hit for the first time.” The logic is worth spelling out: Zerodha gave away the product that earned it little (long-term investing) to attract people, while keeping fees on the product that earned it most (frequent trading in intraday and futures and options). Free delivery trades became the advertisement. Zerodha went from about 70,000 customers in 2016 to around 10 million by 2022, according to YourStory.
 
 ## Varsity: the marketing department that teaches
 
@@ -61,13 +61,13 @@ That structure explains the high profit. Zerodha has no ad budget, an efficient 
 
 Zerodha’s FY26 profit edged up to $461 million while revenue stayed roughly flat, reflecting a slower market since late 2024 and stricter rules on futures and options trading. Reported revenue figures for FY26 vary between sources, from Inc42’s roughly $951 million to a lower figure of $803 million in another report, so treat the exact number with care.
 
-The bigger signal is customers. Zerodha lost 9.95 lakh NSE active clients in FY26, the steepest fall among discount brokers, ending at 68.94 lakh. Its market share of active clients fell to about 15%. Inc42 noted Zerodha still derives a significant share of revenue from active F&O traders, which makes it more exposed than rivals to the new rules.
+The bigger signal is customers. Zerodha lost 995,000 NSE active clients in FY26, the steepest fall among discount brokers, ending at 6.894 million. Its market share of active clients fell to about 15%. Inc42 noted Zerodha still derives a significant share of revenue from active F&O traders, which makes it more exposed than rivals to the new rules.
 
 Here is the twist in Zerodha’s own story: Varsity and low fees attracted serious traders, and serious traders made Zerodha very profitable. When regulators made frequent derivatives trading harder, the customer base Zerodha had built so well became its concentration risk.
 
 ## Zerodha vs Groww
 
-Groww has almost twice as many active clients as Zerodha, about 1.31 crore against 67.6 lakh in July 2026, but Zerodha still earns more. Inc42 calculated Zerodha’s FY26 revenue at about 1.9 times Groww’s and its profit at about 2.1 times. Groww focused on mass-market investing, mutual funds and SIPs; Zerodha on active traders.
+Groww has almost twice as many active clients as Zerodha, about 13.1 million against 6.76 million in July 2026, but Zerodha still earns more. Inc42 calculated Zerodha’s FY26 revenue at about 1.9 times Groww’s and its profit at about 2.1 times. Groww focused on mass-market investing, mutual funds and SIPs; Zerodha on active traders.
 
 Kamath’s response has been to change what Zerodha measures. He said in 2026 that the company now pays closer attention to the money held by customers than to the number of active clients. By that measure, Zerodha says it is India’s largest broker, with $97.3 billion in customer assets. Whether that is a real strategic shift or a way to reframe falling client numbers, the market will tell over the next two years.
 
@@ -108,7 +108,7 @@ Zerodha reported a net profit of $461 million in FY26, up about 1.2% from $455 m
 
 ### Is Zerodha bigger than Groww?
 
-By revenue and profit, yes. By active clients, no: Groww had about 1.31 crore active clients in July 2026 against Zerodha’s 67.6 lakh.
+By revenue and profit, yes. By active clients, no: Groww had about 13.1 million active clients in July 2026 against Zerodha’s 6.76 million.
 
 ### Who founded Zerodha?
 
