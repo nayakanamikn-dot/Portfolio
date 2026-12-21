@@ -16,7 +16,7 @@ heroImageBrief: "Cash-flow diagram: sale, assignment, possible return, with undi
 supportingImageBrief: "Bar pair: $6.6B guarantee ceiling against $13.3B inventory"
 ---
 
-Google Cloud revenue grew 103% year over year to $30.7 billion (about ₹2.86 lakh crore) in the third quarter of 2026. Tucked into Alphabet’s quarterly filing is a detail that headline growth cannot explain: when Google sells certain Tensor Processing Unit (TPU) systems, it can be obliged to buy them back at preset prices. The ceiling on those obligations was $6.6 billion (about ₹61,400 crore) at September 30.
+Google Cloud revenue grew 103% year over year to $30.7 billion in the third quarter of 2026. Tucked into Alphabet’s quarterly filing is a detail that headline growth cannot explain: when Google sells certain Tensor Processing Unit (TPU) systems, it can be obliged to buy them back at preset prices. The ceiling on those obligations was $6.6 billion at September 30.
 
 That clause shifts part of the risk of owning AI hardware from the buyer back to Google. This post explains what the filing says, why a buyer would value that protection, and how it could change competition in custom AI chips.
 
@@ -70,7 +70,7 @@ Yes. Alphabet’s Q3 2026 Form 10-Q describes sales of certain Tensor Processing
 
 ### What is Google’s $6.6 billion TPU guarantee?
 
-The $6.6 billion figure, about ₹61,400 crore, is the maximum potential future payment Google could owe under guarantees to repurchase previously sold TPU hardware, as of September 30, 2026. It is a ceiling. Alphabet said the guarantees’ fair value was immaterial and that exercise looked uneconomic.
+The $6.6 billion figure is the maximum potential future payment Google could owe under guarantees to repurchase previously sold TPU hardware, as of September 30, 2026. It is a ceiling. Alphabet said the guarantees’ fair value was immaterial and that exercise looked uneconomic.
 
 ### Is Google likely to pay out on TPU buybacks?
 
@@ -78,7 +78,7 @@ Alphabet judged exercise of its TPU repurchase guarantees uneconomic at Septembe
 
 ### How fast did Google Cloud grow in Q3 2026?
 
-Google Cloud revenue grew 103% year over year to $30.7 billion, about ₹2.86 lakh crore, in the quarter ended September 30, 2026. Cloud operating income was $11.1 billion against $3.6 billion a year earlier. Alphabet’s total revenue rose 25% to $127.6 billion.
+Google Cloud revenue grew 103% year over year to $30.7 billion in the quarter ended September 30, 2026. Cloud operating income was $11.1 billion against $3.6 billion a year earlier. Alphabet’s total revenue rose 25% to $127.6 billion.
 
 ### What is a residual value guarantee on hardware?
 

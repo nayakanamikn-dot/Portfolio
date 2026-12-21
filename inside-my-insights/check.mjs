@@ -662,6 +662,27 @@ section('Copy rules from the brief', () => {
   return `${posts.length} posts`;
 });
 
+// ---------------------------------------------------------------- 11. money is shown in US dollars only
+// The site owner's rule: no rupee sign anywhere a visitor can see it, alt text and feeds included.
+// The home pages carry base64 images, so only the sign itself is looked for there; "INR 500" or "Rs. 500"
+// is looked for in the posts and the generated pages.
+section('Money in US dollars only (no rupee sign)', () => {
+  const RUPEE = '\u20b9';
+  let n = 0;
+  const look = (rel, text, words) => {
+    if (text === null) return;
+    n++;
+    const i = text.indexOf(RUPEE);
+    if (i >= 0) err(rel, `has a rupee sign: "...${text.slice(Math.max(0, i - 40), i + 20).replace(/\s+/g, ' ')}..." Show the amount in US dollars.`);
+    else if (words && /(?<![\w/+])(?:INR|Rs\.?)\s?\d/.test(text)) err(rel, 'has a rupee amount written as INR or Rs. Show the amount in US dollars.');
+  };
+  for (const f of readdirSync(opts.posts).filter((f) => f.endsWith('.md'))) look(`posts/${f}`, readFileSync(join(opts.posts, f), 'utf8'), true);
+  for (const [rel, content] of files) look(rel, content, true);
+  look('inside-my-insights/more-from-me.json', read('inside-my-insights/more-from-me.json'), true);
+  for (const rel of ['index.html', 'dist/index.html']) look(rel, read(rel), false);
+  return `${n} files`;
+});
+
 // ---------------------------------------------------------------- optional: do the external links answer?
 async function external() {
   const urls = new Map();

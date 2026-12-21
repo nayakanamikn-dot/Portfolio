@@ -16,7 +16,7 @@ heroImageBrief: "Two curves: subscription retention decaying, project pass compl
 supportingImageBrief: "2x2 of jobs: episodic vs habitual, with résumé, photo restoration, language practice and work writing placed"
 ---
 
-AI apps earn more from each paying user than other subscription apps, and lose those users faster. RevenueCat’s 2026 State of Subscription Apps report puts median first-year revenue per AI payer at $30.16 (about ₹2,805), 41% above the $21.37 (about ₹1,987) for non-AI apps. Yet only 6.1% of AI apps’ monthly subscribers are still active a year later, against 9.5% for non-AI apps.
+AI apps earn more from each paying user than other subscription apps, and lose those users faster. RevenueCat’s 2026 State of Subscription Apps report puts median first-year revenue per AI payer at $30.16, 41% above the $21.37 for non-AI apps. Yet only 6.1% of AI apps’ monthly subscribers are still active a year later, against 9.5% for non-AI apps.
 
 The standard advice is to fix retention. For many AI apps, that advice may be wrong. Someone who finishes a résumé, restores old family photos or edits a wedding album has a good reason to cancel. They got what they paid for. For products that solve a short-lived problem, selling the finished job may earn more per user than fighting to extend a subscription.
 
@@ -26,7 +26,7 @@ AI app retention trails other subscription apps at every plan length, according 
 
 The same report shows AI apps winning early. They convert trials to paid users 52% better, earn about 20% more per download and generate 41% more first-year revenue per payer. They also see higher refund rates, 4.2% against 3.5%. AI-powered apps now make up 27.1% of apps on RevenueCat’s platform.
 
-Region matters for anyone building from India. RevenueCat reports median first-year revenue per payer of about $14 (₹1,300) in India and Southeast Asia, against $32 (₹2,976) in North America.
+Region matters for anyone building from India. RevenueCat reports median first-year revenue per payer of about $14 in India and Southeast Asia, against $32 in North America.
 
 ## Why do some AI apps retain users better than others?
 
@@ -74,7 +74,7 @@ AI apps retain 6.1% of monthly subscribers after one year, against 9.5% for non-
 
 ### Do AI apps make more money per user?
 
-Yes. AI apps earn a median $30.16 per payer in the first year, about ₹2,805, which is 41% more than the $21.37 for non-AI apps, RevenueCat reports. They also convert trials to paid users 52% better. Higher churn and refund rates offset part of that advantage over time.
+Yes. AI apps earn a median $30.16 per payer in the first year, which is 41% more than the $21.37 for non-AI apps, RevenueCat reports. They also convert trials to paid users 52% better. Higher churn and refund rates offset part of that advantage over time.
 
 ### Why do users cancel AI app subscriptions?
 

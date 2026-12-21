@@ -1,7 +1,7 @@
 ---
 title: "Atlassian Without a Sales Team: How Jira Sold Itself, and Why That Changed"
 seoTitle: "Atlassian Without a Sales Team: How Jira Sold Itself"
-description: "How Atlassian sold Jira and Confluence without a traditional sales team, why low prices and self-serve buying worked, and what its ₹61,120 crore FY26 and the 2029 Data Center end of life say about the model’s limits."
+description: "How Atlassian sold Jira and Confluence without a traditional sales team, why low prices and self-serve buying worked, and what its $6.57 billion FY26 and the 2029 Data Center end of life say about the model’s limits."
 slug: "atlassian-business-model"
 order: 20
 author: "Anamika Nayak"
@@ -10,33 +10,32 @@ keywords: ["atlassian no sales team", "atlassian growth strategy", "how jira gre
 searchIntent: "Informational; B2B SaaS founders, GTM leaders"
 schema: "Article + FAQPage"
 related: ["cursor-ai-growth", "calendly-growth-strategy", "notion-growth-strategy"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "atlassian-business-model-infographic.png"
-infographicAlt: "Infographic with the Atlassian logo. Atlassian key numbers. Revenue: about ₹61,120 crore (up 26%), FY26 (July 2025 to June 2026). Non-GAAP operating margin: 30% (from 25%), FY26. First venture round: about ₹558 crore (Accel), 2010. Atlassian on the WLMC lens. Wedge: Cheap, self-serve issue tracking for software teams. Loop: One team adopts Jira; teams that work with it adopt it too; developers carry it between jobs. Moat: Years of workflows, Marketplace add-ons, data in Jira and Confluence. Ceiling: Large enterprises need sales and migration help; newer tools such as Linear win new teams. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Atlassian logo. Atlassian key numbers. Revenue: about $6.57 billion (up 26%), FY26 (July 2025 to June 2026). Non-GAAP operating margin: 30% (from 25%), FY26. First venture round: about $60 million (Accel), 2010. Atlassian on the WLMC lens. Wedge: Cheap, self-serve issue tracking for software teams. Loop: One team adopts Jira; teams that work with it adopt it too; developers carry it between jobs. Moat: Years of workflows, Marketplace add-ons, data in Jira and Confluence. Ceiling: Large enterprises need sales and migration help; newer tools such as Linear win new teams."
 ---
 
-In 2010, eight years after it was founded, Atlassian took its first venture money: about ₹558 crore from Accel. TechCrunch noted at the time that the company had 225 employees and hardly any of them in sales. That was the point. Atlassian sold enterprise software the way most companies sell a phone app, through a website and a credit card.
+In 2010, eight years after it was founded, Atlassian took its first venture money: about $60 million from Accel. TechCrunch noted at the time that the company had 225 employees and hardly any of them in sales. That was the point. Atlassian sold enterprise software the way most companies sell a phone app, through a website and a credit card.
 
-The story is a staple of product-led growth talks, usually told with 2015-era facts. The 2026 version is more interesting. Atlassian closed fiscal 2026 with about ₹61,120 crore in revenue, and it is now moving its biggest customers to the cloud on a fixed deadline with white-glove migration help. That is not how a company that “doesn’t sell” behaves, and the change tells you where self-serve buying runs out.
+The story is a staple of product-led growth talks, usually told with 2015-era facts. The 2026 version is more interesting. Atlassian closed fiscal 2026 with about $6.57 billion in revenue, and it is now moving its biggest customers to the cloud on a fixed deadline with white-glove migration help. That is not how a company that “doesn’t sell” behaves, and the change tells you where self-serve buying runs out.
 
 ## Atlassian key numbers
 
 | Metric | Figure | Date | Source |
 |---|---|---|---|
-| Revenue | about ₹61,120 crore (up 26%) | FY26 (July 2025 to June 2026) | Atlassian results |
-| Cloud revenue | about ₹41,020 crore | FY26 | Atlassian results, via Kalkine |
-| Subscription ARR | about ₹61,436 crore (up 23%) | 30 June 2026 | Atlassian results |
-| Remaining performance obligations | about ₹44,800 crore (up 44%) | 30 June 2026 | Atlassian results |
+| Revenue | about $6.57 billion (up 26%) | FY26 (July 2025 to June 2026) | Atlassian results |
+| Cloud revenue | about $4.41 billion | FY26 | Atlassian results, via Kalkine |
+| Subscription ARR | about $6.61 billion (up 23%) | 30 June 2026 | Atlassian results |
+| Remaining performance obligations | about $4.82 billion (up 44%) | 30 June 2026 | Atlassian results |
 | Non-GAAP operating margin | 30% (from 25%) | FY26 | Atlassian results |
 | Revenue growth guidance | about 13% | FY27 | Atlassian, via Kalkine |
-| First venture round | about ₹558 crore (Accel) | 2010 | TechCrunch |
+| First venture round | about $60 million (Accel) | 2010 | TechCrunch |
 | Data Center end of life | 28 March 2029 | Announced 2025 | Atlassian |
 
 ## How did Atlassian start?
 
-Atlassian started in Sydney in 2002, when Mike Cannon-Brookes emailed his University of New South Wales classmates asking who wanted to start a company after graduation. Only Scott Farquhar replied. They funded it with about 10,000 dollars of credit card debt, roughly ₹9.3 lakh at today’s rate. Their stated goals were modest: not wear suits and earn as much as a graduate job paid.
+Atlassian started in Sydney in 2002, when Mike Cannon-Brookes emailed his University of New South Wales classmates asking who wanted to start a company after graduation. Only Scott Farquhar replied. They funded it with about $10,000 of credit card debt. Their stated goals were modest: not wear suits and earn as much as a graduate job paid.
 
-Their first big product was Jira, a bug and issue tracker for software teams, followed by Confluence, a team wiki. The company was profitable early; SmartCompany reported flagship product sales of around ₹12 crore in 2003. Founding in Sydney during what the founders called “the nuclear winter for tech” after the dot-com crash made raising money hard anyway.
+Their first big product was Jira, a bug and issue tracker for software teams, followed by Confluence, a team wiki. The company was profitable early; SmartCompany reported flagship product sales of around $1.3 million in 2003. Founding in Sydney during what the founders called “the nuclear winter for tech” after the dot-com crash made raising money hard anyway.
 
 ## How did Atlassian sell without a sales team?
 
@@ -64,9 +63,9 @@ This is the underrated half of Atlassian’s moat. Low prices got teams in. The 
 
 ## How does Atlassian make money?
 
-Atlassian makes money mainly from subscriptions to its cloud products, such as Jira, Confluence, Jira Service Management and Loom, plus Data Center licences for customers who run the software on their own servers. In FY26, cloud revenue was about ₹41,020 crore of the ₹61,120 crore total. It also sells its AI assistant Rovo and earns a share of Marketplace sales.
+Atlassian makes money mainly from subscriptions to its cloud products, such as Jira, Confluence, Jira Service Management and Loom, plus Data Center licences for customers who run the software on their own servers. In FY26, cloud revenue was about $4.41 billion of the $6.57 billion total. It also sells its AI assistant Rovo and earns a share of Marketplace sales.
 
-Profitability improved sharply in FY26. Non-GAAP operating margin rose to 30% from 25%, and Atlassian reported a GAAP operating profit for the year after a loss the year before. It also bought back about ₹16,740 crore of its own shares.
+Profitability improved sharply in FY26. Non-GAAP operating margin rose to 30% from 25%, and Atlassian reported a GAAP operating profit for the year after a loss the year before. It also bought back about $1.8 billion of its own shares.
 
 ## The cloud shift and Data Center end of life
 
@@ -111,7 +110,7 @@ Subscriptions to cloud products such as Jira, Confluence and Jira Service Manage
 
 ### How much revenue does Atlassian make?
 
-About ₹61,120 crore in fiscal 2026 (July 2025 to June 2026), up 26%.
+About $6.57 billion in fiscal 2026 (July 2025 to June 2026), up 26%.
 
 ### When does Atlassian Data Center end?
 

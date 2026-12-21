@@ -1,7 +1,7 @@
 ---
 title: "Stripe’s Growth Strategy: Why Seven Lines of Code Was Only the Wedge"
 seoTitle: "Stripe’s Growth: Why Seven Lines of Code Was Only the Wedge"
-description: "How Stripe won developers with a simple payments API and the Collison installation, then built a suite that processed ₹176.7 lakh crore in 2025 and now forms a quarter of new Delaware companies."
+description: "How Stripe won developers with a simple payments API and the Collison installation, then built a suite that processed $1.9 trillion in 2025 and now forms a quarter of new Delaware companies."
 slug: "stripe-growth-strategy"
 order: 16
 author: "Anamika Nayak"
@@ -10,26 +10,25 @@ keywords: ["collison installation", "stripe business model", "stripe developer e
 searchIntent: "Informational; developer-tool founders, fintech PMs"
 schema: "Article + FAQPage"
 related: ["cursor-ai-growth", "atlassian-business-model", "zerodha-business-model"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "stripe-growth-strategy-infographic.png"
-infographicAlt: "Infographic with the Stripe logo. Stripe key numbers. Total volume on Stripe: ₹176.7 lakh crore (up 34%), about 1.6% of world GDP, 2025. Businesses served: more than 5 million, directly or via platforms, 2025. Share of Dow Jones companies using Stripe: 90%, 2025. Stripe on the WLMC lens. Wedge: A payments API developers could set up in an afternoon. Loop: Developers carry Stripe between jobs; startups grow up on it; Atlas brings in founders at incorporation. Moat: Bundle of Billing, Tax, Radar and Connect; data from ₹176.7 lakh crore of volume for fraud models. Ceiling: Payment fees under price pressure from rivals and new rails. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Stripe logo. Stripe key numbers. Total volume on Stripe: $1.9 trillion (up 34%), about 1.6% of world GDP, 2025. Businesses served: more than 5 million, directly or via platforms, 2025. Share of Dow Jones companies using Stripe: 90%, 2025. Stripe on the WLMC lens. Wedge: A payments API developers could set up in an afternoon. Loop: Developers carry Stripe between jobs; startups grow up on it; Atlas brings in founders at incorporation. Moat: Bundle of Billing, Tax, Radar and Connect; data from $1.9 trillion of volume for fraud models. Ceiling: Payment fees under price pressure from rivals and new rails."
 ---
 
 In 2010, accepting card payments on a website meant applying for a merchant account, signing up with a payment gateway, dealing with a bank and often waiting weeks. Patrick and John Collison reduced the developer’s part of that to a few lines of code that could be pasted into a site. Stripe launched publicly in 2011.
 
-Every Stripe growth story starts there, and most end there too. But the seven lines explain how Stripe got its first customers, not why businesses running on it moved ₹176.7 lakh crore through it in 2025. That part of the story is about what Stripe sold to developers after they were already in.
+Every Stripe growth story starts there, and most end there too. But the seven lines explain how Stripe got its first customers, not why businesses running on it moved $1.9 trillion through it in 2025. That part of the story is about what Stripe sold to developers after they were already in.
 
 ## Stripe key numbers
 
 | Metric | Figure | Date | Source |
 |---|---|---|---|
-| Total volume on Stripe | ₹176.7 lakh crore (up 34%), about 1.6% of world GDP | 2025 | Stripe annual letter |
+| Total volume on Stripe | $1.9 trillion (up 34%), about 1.6% of world GDP | 2025 | Stripe annual letter |
 | Businesses served | more than 5 million, directly or via platforms | 2025 | Stripe annual letter |
 | Share of Dow Jones companies using Stripe | 90% | 2025 | Stripe annual letter |
 | Share of new Delaware corporations formed with Stripe Atlas | 25% | 2025 | Stripe annual letter |
-| Revenue suite (Billing, Invoicing, Tax and more) | on track for about ₹9,300 crore a year | 2026 | Stripe annual letter |
+| Revenue suite (Billing, Invoicing, Tax and more) | on track for about $1 billion a year | 2026 | Stripe annual letter |
 | New businesses based outside the US | 57% of 2025 joiners | 2025 | FXC Intelligence |
-| Valuation in employee tender | ₹14.8 lakh crore (up 74% from February 2025) | Early 2026 | Stripe newsroom |
+| Valuation in employee tender | $159 billion (up 74% from February 2025) | Early 2026 | Stripe newsroom |
 
 ## What problem did Stripe solve?
 
@@ -53,7 +52,7 @@ The pattern has a cost: developer-led adoption brought Stripe millions of small 
 
 Stripe makes most of its money from a fee on each payment it processes, typically a percentage of the transaction plus a small fixed amount, varying by country and payment method. It also charges for products beyond payments: Billing for subscriptions, Invoicing, Tax for sales-tax calculation, Radar for fraud, Connect for platforms, Atlas for company formation and more.
 
-Stripe does not publish revenue as a private company, but its 2025 letter said it remained “robustly profitable.” The detail worth noting is the Revenue suite, the Billing, Invoicing and Tax products, which Stripe said was on track to reach about ₹9,300 crore a year in 2026. That is a sizeable software business sitting on top of the payments business.
+Stripe does not publish revenue as a private company, but its 2025 letter said it remained “robustly profitable.” The detail worth noting is the Revenue suite, the Billing, Invoicing and Tax products, which Stripe said was on track to reach about $1 billion a year in 2026. That is a sizeable software business sitting on top of the payments business.
 
 ## From API to suite: the real growth story
 
@@ -73,7 +72,7 @@ Stripe’s newest bets are payments made by AI agents and payments in stablecoin
 
 ## Why is Stripe still private?
 
-Stripe has stayed private and used employee tender offers, where investors buy shares from staff, instead of an IPO. Its early-2026 tender valued it at about ₹14.8 lakh crore. Profitable companies with willing investors have less need to list, and staying private spares Stripe quarterly disclosure. The cost is that outsiders, including writers like me, see only what Stripe chooses to publish.
+Stripe has stayed private and used employee tender offers, where investors buy shares from staff, instead of an IPO. Its early-2026 tender valued it at about $159 billion. Profitable companies with willing investors have less need to list, and staying private spares Stripe quarterly disclosure. The cost is that outsiders, including writers like me, see only what Stripe chooses to publish.
 
 ## What founders can take from Stripe
 
@@ -89,7 +88,7 @@ Stripe has stayed private and used employee tender offers, where investors buy s
 |---|---|
 | Wedge | A payments API developers could set up in an afternoon |
 | Loop | Developers carry Stripe between jobs; startups grow up on it; Atlas brings in founders at incorporation |
-| Moat | Bundle of Billing, Tax, Radar and Connect; data from ₹176.7 lakh crore of volume for fraud models |
+| Moat | Bundle of Billing, Tax, Radar and Connect; data from $1.9 trillion of volume for fraud models |
 | Ceiling | Payment fees under price pressure from rivals and new rails |
 
 ## FAQ
@@ -108,11 +107,11 @@ Mostly from a fee on each transaction, plus subscription and usage fees for prod
 
 ### How much volume does Stripe process?
 
-Businesses on Stripe generated about ₹176.7 lakh crore in total volume in 2025, up 34%.
+Businesses on Stripe generated about $1.9 trillion in total volume in 2025, up 34%.
 
 ### Is Stripe a public company?
 
-No. Stripe is private and gives employees liquidity through tender offers, most recently at a valuation of about ₹14.8 lakh crore.
+No. Stripe is private and gives employees liquidity through tender offers, most recently at a valuation of about $159 billion.
 
 ### Who founded Stripe?
 

@@ -1,7 +1,7 @@
 ---
-title: "How Cursor Reached ₹37,200 Crore in Annual Revenue in About Three Years"
-seoTitle: "How Cursor Hit ₹37,200 Crore Annual Revenue in About 3 Years"
-description: "How Cursor, the AI code editor from Anysphere, went from ₹9.3 crore to ₹37,200 crore in annualised revenue, why it forked VS Code, how it moved into enterprise, and why it sold to SpaceX."
+title: "How Cursor Reached $4 Billion in Annual Revenue in About Three Years"
+seoTitle: "How Cursor Hit $4 Billion Annual Revenue in About 3 Years"
+description: "How Cursor, the AI code editor from Anysphere, went from $1 million to $4 billion in annualised revenue, why it forked VS Code, how it moved into enterprise, and why it sold to SpaceX."
 slug: "cursor-ai-growth"
 order: 17
 author: "Anamika Nayak"
@@ -10,12 +10,11 @@ keywords: ["anysphere", "cursor revenue", "cursor spacex acquisition", "how curs
 searchIntent: "Informational with news freshness; AI founders, engineers, investors"
 schema: "Article + FAQPage"
 related: ["stripe-growth-strategy", "atlassian-business-model", "figma-growth-strategy"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "cursor-ai-growth-infographic.png"
-infographicAlt: "Infographic with the Cursor logo. Cursor key numbers, a bar chart of annualised revenue: about ₹9.3 crore in December 2023; about ₹930 crore in January 2025; about ₹9,300 crore in November 2025; about ₹18,600 crore in February 2026; about ₹37,200 crore in early June 2026, about 75% from enterprises. Cursor on the WLMC lens. Wedge: AI-native coding inside a familiar VS Code editor. Loop: Developers share what Cursor built; teammates try it; companies buy it. Moat: Editor-level integration, usage data, in-house models, SpaceX compute since 2026. Ceiling: Model costs, rivals owned by model makers, now SpaceX’s strategic priorities. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Cursor logo. Cursor key numbers, a bar chart of annualised revenue: about $1 million in December 2023; about $100 million in January 2025; about $1 billion in November 2025; about $2 billion in February 2026; about $4 billion in early June 2026, about 75% from enterprises. Cursor on the WLMC lens. Wedge: AI-native coding inside a familiar VS Code editor. Loop: Developers share what Cursor built; teammates try it; companies buy it. Moat: Editor-level integration, usage data, in-house models, SpaceX compute since 2026. Ceiling: Model costs, rivals owned by model makers, now SpaceX’s strategic priorities."
 ---
 
-In December 2023 Cursor was making revenue at a rate of about ₹9.3 crore a year. By early June 2026, Forbes reported the figure at about ₹37,200 crore. Two months later the company behind it, Anysphere, was a wholly owned subsidiary of SpaceX, bought for about ₹5.58 lakh crore in stock.
+In December 2023 Cursor was making revenue at a rate of about $1 million a year. By early June 2026, Forbes reported the figure at about $4 billion. Two months later the company behind it, Anysphere, was a wholly owned subsidiary of SpaceX, bought for about $60 billion in stock.
 
 Cursor is usually described as the fastest-growing software company ever, and on the reported numbers that is probably true. The more useful question for anyone building on AI is why the story ended in an acquisition by a company that owns rockets and data centres. The answer runs through Cursor’s costs as much as its growth.
 
@@ -23,13 +22,13 @@ Cursor is usually described as the fastest-growing software company ever, and on
 
 | Metric | Figure | Date | Source |
 |---|---|---|---|
-| Annualised revenue | about ₹9.3 crore | December 2023 | SaaStr timeline |
-| Annualised revenue | about ₹930 crore | January 2025 | Company, via press |
-| Annualised revenue | about ₹9,300 crore | November 2025 | Anysphere |
-| Annualised revenue | about ₹18,600 crore | February 2026 | Bloomberg |
-| Annualised revenue | about ₹37,200 crore, about 75% from enterprises | Early June 2026 | Forbes, via Dealroom |
-| Valuation | ₹2.72 lakh crore (Series D) | November 2025 | Company, via press |
-| Acquisition by SpaceX | about ₹5.58 lakh crore, all stock | Closed 14 August 2026 | Bloomberg Law |
+| Annualised revenue | about $1 million | December 2023 | SaaStr timeline |
+| Annualised revenue | about $100 million | January 2025 | Company, via press |
+| Annualised revenue | about $1 billion | November 2025 | Anysphere |
+| Annualised revenue | about $2 billion | February 2026 | Bloomberg |
+| Annualised revenue | about $4 billion, about 75% from enterprises | Early June 2026 | Forbes, via Dealroom |
+| Valuation | $29.3 billion (Series D) | November 2025 | Company, via press |
+| Acquisition by SpaceX | about $60 billion, all stock | Closed 14 August 2026 | Bloomberg Law |
 | Daily active users | more than 1 million | December 2025 | Contrary Research |
 
 ## Who built Cursor, and what was the bet?
@@ -44,9 +43,9 @@ Cursor forked Visual Studio Code, Microsoft’s open-source editor, so developer
 
 At the time this looked like wasted effort; every rival was building a Copilot-style extension. In hindsight it solved two problems at once. It removed switching cost for users, and it let Cursor build features, such as multi-file edits and agent mode, that an extension inside someone else’s editor could not.
 
-## Zero marketing to ₹930 crore
+## Zero marketing to $100 million
 
-Cursor reached about ₹930 crore in annualised revenue in January 2025, roughly 20 months after launch, with no marketing spend, according to SaaStr. Growth came from developers recommending it to each other and posting what it could do. Individual developers paid for subscriptions themselves, which meant no sales cycle and no procurement.
+Cursor reached about $100 million in annualised revenue in January 2025, roughly 20 months after launch, with no marketing spend, according to SaaStr. Growth came from developers recommending it to each other and posting what it could do. Individual developers paid for subscriptions themselves, which meant no sales cycle and no procurement.
 
 I’d add one caveat to the “zero marketing” story. Cursor did not market itself because it did not need to: it sat inside the tool most developers already used, solved a problem they felt every hour, and the results were visible and shareable. Zero marketing is the result of a very specific product position, not a strategy other founders can pick off a shelf.
 
@@ -70,7 +69,7 @@ Owning models is expensive, though. Training needs large amounts of computing po
 
 ## Why did SpaceX buy Cursor?
 
-SpaceX bought Cursor to strengthen the AI coding products of SpaceXAI, which includes xAI’s Grok, against Anthropic and OpenAI. Cursor got access to what it calls the largest GPU fleet in the world. The two first agreed an option deal in April 2026 in which SpaceX could buy Cursor for about ₹5.58 lakh crore or pay a ₹93,000 crore break-up fee.
+SpaceX bought Cursor to strengthen the AI coding products of SpaceXAI, which includes xAI’s Grok, against Anthropic and OpenAI. Cursor got access to what it calls the largest GPU fleet in the world. The two first agreed an option deal in April 2026 in which SpaceX could buy Cursor for about $60 billion or pay a $10 billion break-up fee.
 
 SpaceX chose to buy, signed a binding agreement in June 2026 days after its own IPO, and closed the deal on 14 August. Cursor kept its name and brand. Its stated role is to help make Grok more useful and to keep improving Cursor itself.
 
@@ -97,11 +96,11 @@ The logic, in my reading: in AI software, profit tends to sit with whoever owns 
 
 ### How fast did Cursor grow?
 
-Cursor’s annualised revenue went from about ₹9.3 crore in December 2023 to about ₹930 crore in January 2025, ₹9,300 crore in November 2025 and about ₹37,200 crore by June 2026.
+Cursor’s annualised revenue went from about $1 million in December 2023 to about $100 million in January 2025, $1 billion in November 2025 and about $4 billion by June 2026.
 
 ### Who owns Cursor?
 
-SpaceX. It completed an all-stock acquisition of Anysphere, Cursor’s maker, valued at about ₹5.58 lakh crore, on 14 August 2026.
+SpaceX. It completed an all-stock acquisition of Anysphere, Cursor’s maker, valued at about $60 billion, on 14 August 2026.
 
 ### Why did Cursor fork VS Code?
 
@@ -109,7 +108,7 @@ So developers could switch without losing their extensions and settings, and so 
 
 ### Did Cursor spend money on marketing?
 
-Not to reach about ₹930 crore in annualised revenue, according to SaaStr. It later built an enterprise sales team.
+Not to reach about $100 million in annualised revenue, according to SaaStr. It later built an enterprise sales team.
 
 ### Who founded Cursor?
 

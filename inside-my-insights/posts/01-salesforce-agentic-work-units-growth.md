@@ -18,13 +18,13 @@ supportingImageBrief: "Scatter of tasks per case against cost per durable resolu
 
 On December 2, 2026, Salesforce reported 7.2 billion Agentic Work Units for its fiscal third quarter. Measured against the second quarter as first reported (3.2 billion), that is 125% growth. Measured against the second quarter as Salesforce restated it the same day (4.0 billion), it is 80%.
 
-The 45-point gap comes entirely from the baseline an analyst picks. It also hides a more useful question for anyone buying AI agents for customer support: does more agent activity mean more customer problems solved per rupee spent?
+The 45-point gap comes entirely from the baseline an analyst picks. It also hides a more useful question for anyone buying AI agents for customer support: does more agent activity mean more customer problems solved per dollar spent?
 
 ## What are Salesforce Agentic Work Units?
 
 Agentic Work Units (AWUs) are Salesforce’s count of production tasks completed by AI agents and AI-powered features on its platform, such as updating a record, triggering a workflow or resolving a case. Salesforce reported 7.2 billion AWUs in fiscal Q3 2027 (August to October 2026) and 15.2 billion to date. From this quarter the count includes activity from the acquired Fin and Qualified agents.
 
-The same release reported revenue of $11.6 billion (about ₹1.08 lakh crore), up 13% year over year. It did not give an Agentforce annual recurring revenue figure, which earlier quarters had featured. That leaves AWUs as the headline AI metric, so how they are counted matters.
+The same release reported revenue of $11.6 billion, up 13% year over year. It did not give an Agentforce annual recurring revenue figure, which earlier quarters had featured. That leaves AWUs as the headline AI metric, so how they are counted matters.
 
 ## Why does Salesforce’s AI growth rate depend on the baseline?
 
@@ -43,7 +43,7 @@ Neither number is wrong. They answer different questions. If you read a headline
 
 More AI agent work does not automatically mean more cases closed. One support case can generate several work units: a record update, a workflow trigger, a lookup, a reply. If the number of tasks per case rises, platform activity grows faster than resolutions. A support leader should track cost per case that stays solved, because task counts measure effort, while customers pay for outcomes.
 
-Pricing makes the gap concrete. Fin lists $0.99 per outcome (about ₹92), subject to a minimum commitment. Salesforce said on its earnings call that its own Fin deployment handles all of its help-site traffic at a 76% resolution rate. Both numbers describe outcomes. AWUs describe activity. A vendor can report fast activity growth while the buyer’s cost per solved problem stays flat.
+Pricing makes the gap concrete. Fin lists $0.99 per outcome, subject to a minimum commitment. Salesforce said on its earnings call that its own Fin deployment handles all of its help-site traffic at a 76% resolution rate. Both numbers describe outcomes. AWUs describe activity. A vendor can report fast activity growth while the buyer’s cost per solved problem stays flat.
 
 ## How to measure AI agent ROI in customer support
 
@@ -91,7 +91,7 @@ Salesforce’s fiscal Q3 2027 results release did not include an Agentforce annu
 
 ### What does Fin charge per resolution?
 
-Fin lists $0.99 per outcome, about ₹92, subject to a minimum commitment. Salesforce acquired Fin in 2026, and executives said its revenue is recognized entirely on consumption. Per-outcome pricing means the buyer pays for resolved conversations, which makes cost per durable resolution the natural way to compare it with seat-based tools.
+Fin lists $0.99 per outcome, subject to a minimum commitment. Salesforce acquired Fin in 2026, and executives said its revenue is recognized entirely on consumption. Per-outcome pricing means the buyer pays for resolved conversations, which makes cost per durable resolution the natural way to compare it with seat-based tools.
 
 ### What is cost per durable resolution?
 

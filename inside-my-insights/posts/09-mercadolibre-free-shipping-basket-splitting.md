@@ -30,7 +30,7 @@ The volume response was immediate. Items sold in Brazil accelerated from 26% gro
 
 MercadoLibre’s free shipments in the R$19 to R$79 band turned positive on variable contribution in September 2026, for the first time since the threshold change. Brazil’s FX-neutral cost per shipment fell 5% year over year in Q3 2026 and 14% compared with the period before the change, helped by volume and warehouse automation.
 
-The company-wide picture is tighter. Net shipping margin as a share of gross merchandise value fell about two percentage points between Q1 2025 and Q3 2026. Group revenue grew 45% to $10.75 billion (about ₹1 lakh crore) in Q3 2026, while operating margin was 6.3%, 40 basis points below the second quarter. Management cited free shipping, new warehouse capacity and affiliate marketing spend.
+The company-wide picture is tighter. Net shipping margin as a share of gross merchandise value fell about two percentage points between Q1 2025 and Q3 2026. Group revenue grew 45% to $10.75 billion in Q3 2026, while operating margin was 6.3%, 40 basis points below the second quarter. Management cited free shipping, new warehouse capacity and affiliate marketing spend.
 
 Positive variable contribution in one price band still excludes fixed network costs, such as the warehouses built to handle the volume.
 

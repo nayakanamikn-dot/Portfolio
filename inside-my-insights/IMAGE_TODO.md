@@ -123,7 +123,7 @@ Two curves: subscription retention decaying, project pass completions and repeat
 
 2x2 of jobs: episodic vs habitual, with résumé, photo restoration, language practice and work writing placed
 
-## 11. How Canva Grew: Templates, SEO and the Free Plan Behind a ₹37,200 Crore Business
+## 11. How Canva Grew: Templates, SEO and the Free Plan Behind a $4 Billion Business
 
 Page: /insights/canva-growth-strategy (source: posts/11-canva-growth-strategy.md)
 
@@ -219,7 +219,7 @@ No brief yet.
 
 /insights/img/stripe-growth-strategy-infographic.png (1296 x 1620), shown after the introduction, with the alt text from `infographicAlt`.
 
-## 17. How Cursor Reached ₹37,200 Crore in Annual Revenue in About Three Years
+## 17. How Cursor Reached $4 Billion in Annual Revenue in About Three Years
 
 Page: /insights/cursor-ai-growth (source: posts/17-cursor-ai-growth.md)
 

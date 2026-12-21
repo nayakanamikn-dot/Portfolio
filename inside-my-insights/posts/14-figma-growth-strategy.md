@@ -10,27 +10,26 @@ keywords: ["figma business model", "figma vs adobe", "figma adobe deal", "how fi
 searchIntent: "Informational; designers, PMs, SaaS founders"
 schema: "Article + FAQPage"
 related: ["canva-growth-strategy", "notion-growth-strategy", "cursor-ai-growth"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "figma-growth-strategy-infographic.png"
-infographicAlt: "Infographic with the Figma logo. Figma key numbers. Revenue: ₹3,640 crore (up 43%), Q3 2026. Net dollar retention: 131% (fifth straight quarter above 130%), Q3 2026. Customers paying above ₹9.3 lakh a year: 16,566, Q3 2026. Figma on the WLMC lens. Wedge: Fast, professional interface design in a browser. Loop: A designer shares a link; viewers and developers join free; teams standardise. Moat: Shared files across whole product teams, design systems, plugins, Dev Mode. Ceiling: AI inference costs on a seat-priced model, AI tools that generate interfaces. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Figma logo. Figma key numbers. Revenue: $391 million (up 43%), Q3 2026. Net dollar retention: 131% (fifth straight quarter above 130%), Q3 2026. Customers paying above $10,000 a year: 16,566, Q3 2026. Figma on the WLMC lens. Wedge: Fast, professional interface design in a browser. Loop: A designer shares a link; viewers and developers join free; teams standardise. Moat: Shared files across whole product teams, design systems, plugins, Dev Mode. Ceiling: AI inference costs on a seat-priced model, AI tools that generate interfaces."
 ---
 
 Figma spent four years building before most people could use it. Dylan Field and Evan Wallace started the company in 2012 and launched the editor publicly in 2016, a long time for a startup to stay quiet. The bet they were working on, a professional design tool that runs in a web browser, sounded impossible to most investors at the time.
 
-Ten years later Figma is a public company guiding to about ₹13,930 crore in 2026 revenue. Its growth came less from beating rivals on features and more from changing who touches a design file. That shift, plus an acquisition that collapsed in Figma’s favour, explains most of the story.
+Ten years later Figma is a public company guiding to about $1.5 billion in 2026 revenue. Its growth came less from beating rivals on features and more from changing who touches a design file. That shift, plus an acquisition that collapsed in Figma’s favour, explains most of the story.
 
 ## Figma key numbers
 
 | Metric | Figure | Date | Source |
 |---|---|---|---|
-| Revenue | ₹3,640 crore (up 43%) | Q3 2026 | Figma results release |
-| Full-year revenue guidance | about ₹13,930 crore (about 42% growth) | 2026 | Figma results, via Quartr |
+| Revenue | $391 million (up 43%) | Q3 2026 | Figma results release |
+| Full-year revenue guidance | about $1.5 billion (about 42% growth) | 2026 | Figma results, via Quartr |
 | Net dollar retention | 131% (fifth straight quarter above 130%) | Q3 2026 | Results coverage |
-| Customers paying above ₹9.3 lakh a year | 16,566 | Q3 2026 | Results coverage |
-| Customers paying above ₹93 lakh a year | 1,717 | Q3 2026 | Results coverage |
-| Revenue for the year | about ₹9,821 crore | 2025 | Figma, via coverage |
-| Adobe termination fee | ₹9,300 crore | December 2023 | Bloomberg |
-| IPO | priced at ₹3,069 a share, raised about ₹11,160 crore | July 2025 | Axios |
+| Customers paying above $10,000 a year | 16,566 | Q3 2026 | Results coverage |
+| Customers paying above $100,000 a year | 1,717 | Q3 2026 | Results coverage |
+| Revenue for the year | about $1.06 billion | 2025 | Figma, via coverage |
+| Adobe termination fee | $1 billion | December 2023 | Bloomberg |
+| IPO | priced at $33 a share, raised about $1.2 billion | July 2025 | Axios |
 
 ## How did Figma start?
 
@@ -64,19 +63,19 @@ The result is that the buying decision moved from “which tool does our designe
 
 ## The Adobe deal, and why its collapse helped
 
-Adobe agreed to buy Figma for about ₹1.86 lakh crore in September 2022, roughly 50 times Figma’s annual recurring revenue at the time. UK and EU competition regulators objected that the deal would remove a key rival, and in December 2023 the companies abandoned it. Adobe paid Figma a ₹9,300 crore termination fee.
+Adobe agreed to buy Figma for about $20 billion in September 2022, roughly 50 times Figma’s annual recurring revenue at the time. UK and EU competition regulators objected that the deal would remove a key rival, and in December 2023 the companies abandoned it. Adobe paid Figma a $1 billion termination fee.
 
 The contrarian read is that losing the deal was good for Figma. It walked away with a large cash cushion, no integration risk, and its independence. Axios reported Figma began planning an IPO almost immediately after the deal collapsed but was in no rush, thanks to the fee. Adobe, meanwhile, put its competing tool, Adobe XD, into maintenance mode. Regulators had effectively confirmed Figma as the category leader.
 
 ## The IPO and the share price since
 
-Figma priced its IPO at ₹3,069 a share on 30 July 2025, above its expected range, raising about ₹11,160 crore at a valuation near ₹1.79 lakh crore. The shares jumped as much as 275% on the first day, briefly valuing Figma near ₹6.3 lakh crore.
+Figma priced its IPO at $33 a share on 30 July 2025, above its expected range, raising about $1.2 billion at a valuation near $19.3 billion. The shares jumped as much as 275% on the first day, briefly valuing Figma near $68 billion.
 
 That did not last. By late 2026 the shares traded well below the IPO price, according to Yahoo Finance data cited by FourWeekMBA. The business kept growing faster than at the IPO; what changed was investor worry about AI.
 
 ## How does Figma make money?
 
-Figma makes money from subscriptions sold per seat, with a free starter plan, paid Professional, Organization and Enterprise plans, and separate seats for developers using Dev Mode. In 2026 it added AI credits, which customers buy and spend on Figma’s AI features and agent. Large companies drive growth: 1,717 customers paid above ₹93 lakh a year by Q3 2026.
+Figma makes money from subscriptions sold per seat, with a free starter plan, paid Professional, Organization and Enterprise plans, and separate seats for developers using Dev Mode. In 2026 it added AI credits, which customers buy and spend on Figma’s AI features and agent. Large companies drive growth: 1,717 customers paid above $100,000 a year by Q3 2026.
 
 ## The AI cost question
 
@@ -115,7 +114,7 @@ Through per-seat subscriptions (Professional, Organization, Enterprise), Dev Mod
 
 ### Why did the Adobe Figma deal fail?
 
-UK and EU regulators objected that combining the two leading design tools would reduce competition. The companies ended the deal in December 2023, and Adobe paid a ₹9,300 crore fee.
+UK and EU regulators objected that combining the two leading design tools would reduce competition. The companies ended the deal in December 2023, and Adobe paid a $1 billion fee.
 
 ### When did Figma go public?
 

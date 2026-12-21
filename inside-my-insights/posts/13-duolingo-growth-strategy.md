@@ -10,9 +10,8 @@ keywords: ["duolingo streak psychology", "duolingo gamification", "duolingo busi
 searchIntent: "Informational; product managers and app founders"
 schema: "Article + FAQPage"
 related: ["canva-growth-strategy", "notion-growth-strategy", "cursor-ai-growth"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "duolingo-growth-strategy-infographic.png"
-infographicAlt: "Infographic with the Duolingo logo. Duolingo key numbers. Daily active users: 64.9 million (up 29%), Q3 2026. Paid subscribers: 13.1 million (up 14%), end of Q3 2026. Users with a 365-day streak: more than 10 million, February 2026. Duolingo on the WLMC lens. Wedge: Free, five-minute language lessons on a phone. Loop: Streaks and reminders bring users back; shared streaks and social posts bring new ones. Moat: Years of experiment data, a mascot people like, the habit itself. Ceiling: Paid conversion, and free AI tutors that compete for the same daily minutes. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Duolingo logo. Duolingo key numbers. Daily active users: 64.9 million (up 29%), Q3 2026. Paid subscribers: 13.1 million (up 14%), end of Q3 2026. Users with a 365-day streak: more than 10 million, February 2026. Duolingo on the WLMC lens. Wedge: Free, five-minute language lessons on a phone. Loop: Streaks and reminders bring users back; shared streaks and social posts bring new ones. Moat: Years of experiment data, a mascot people like, the habit itself. Ceiling: Paid conversion, and free AI tutors that compete for the same daily minutes."
 ---
 
 In Q3 2026, Duolingo’s daily active users grew 29%. Its paid subscribers grew 14%. Most write-ups of Duolingo stop at the first number and the owl memes. The gap between the two numbers is more interesting, because Duolingo chose it on purpose.
@@ -26,9 +25,9 @@ At the start of 2026, co-founder and CEO Luis von Ahn said one priority was maki
 | Daily active users | 64.9 million (up 29%) | Q3 2026 | Duolingo shareholder letter |
 | Monthly active users | 153.1 million | Q3 2026 | Duolingo 10-Q |
 | Paid subscribers | 13.1 million (up 14%) | End of Q3 2026 | Duolingo shareholder letter |
-| Revenue | ₹2,874 crore (up 14%) | Q3 2026 | Duolingo shareholder letter |
+| Revenue | $309 million (up 14%) | Q3 2026 | Duolingo shareholder letter |
 | Subscription share of revenue | about 87% | Q3 2026 | Results coverage |
-| Full-year revenue guidance | about ₹11,346 crore | 2026 | Results coverage |
+| Full-year revenue guidance | about $1.22 billion | 2026 | Results coverage |
 | Current user retention rate | 84%, a record | Q2 2026 | Results coverage |
 | Users with a 365-day streak | more than 10 million | February 2026 | Duolingo, via PocketGamer.biz |
 
@@ -66,7 +65,7 @@ The logic, in von Ahn’s framing: a great free product gets people talking, and
 
 Duolingo makes money mainly from subscriptions, which brought in about 87% of Q3 2026 revenue. Super Duolingo removes ads and adds features, and the higher Max tier adds AI features such as conversation practice. The rest comes from ads shown to free users, in-app purchases and the Duolingo English Test, an online English exam used for university admissions.
 
-Q3 2026 revenue was ₹2,874 crore, up 14%, and the company raised its full-year guidance to about ₹11,346 crore. Profit looked weaker: net income fell to about ₹253 crore from about ₹2,717 crore, but most of that gap came from a one-time tax benefit in the year-earlier quarter.
+Q3 2026 revenue was $309 million, up 14%, and the company raised its full-year guidance to about $1.22 billion. Profit looked weaker: net income fell to about $27.2 million from about $292 million, but most of that gap came from a one-time tax benefit in the year-earlier quarter.
 
 ## The engagement versus monetisation gap
 
@@ -125,7 +124,7 @@ In April 2025 the CEO said Duolingo would replace contractor work with AI where 
 
 ### Is Duolingo profitable?
 
-Yes, on a reported basis. Q3 2026 net income was about ₹253 crore, lower than a year earlier because of a one-time tax benefit in Q3 2025.
+Yes, on a reported basis. Q3 2026 net income was about $27.2 million, lower than a year earlier because of a one-time tax benefit in Q3 2025.
 
 ## Sources
 

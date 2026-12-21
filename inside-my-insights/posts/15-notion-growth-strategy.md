@@ -10,9 +10,8 @@ keywords: ["notion business model", "notion kyoto story", "notion community led 
 searchIntent: "Informational; founders, community marketers"
 schema: "Article + FAQPage"
 related: ["canva-growth-strategy", "atlassian-business-model", "figma-growth-strategy"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "notion-growth-strategy-infographic.png"
-infographicAlt: "Infographic with the Notion logo. Notion key numbers. Users: 100 million, 2026. Fortune 100 using Notion: 62%, 2026. Annual revenue: passed ₹4,650 crore, September 2025. Notion on the WLMC lens. Wedge: A flexible page that could become notes, docs or a tracker. Loop: Users build templates and share them; others copy them and start using Notion. Moat: Company knowledge stored in Notion, templates and integrations, user habit. Ceiling: Low revenue per user, competition from Microsoft, Google and Atlassian. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Notion logo. Notion key numbers. Users: 100 million, 2026. Fortune 100 using Notion: 62%, 2026. Annual revenue: passed $500 million, September 2025. Notion on the WLMC lens. Wedge: A flexible page that could become notes, docs or a tracker. Loop: Users build templates and share them; others copy them and start using Notion. Moat: Company knowledge stored in Notion, templates and integrations, user habit. Ceiling: Low revenue per user, competition from Microsoft, Google and Atlassian."
 ---
 
 In 2015 Notion had a product that crashed constantly, angel money running out, and four employees. Ivan Zhao and Simon Last chose to lay the team off and start again, and moved to Kyoto because living there cost less than half as much as San Francisco. “If you looked at the burn rate, we all would’ve died together,” Zhao told Figma’s blog. “It wasn’t much of a choice.”
@@ -25,11 +24,11 @@ By 2026 Notion said it had 100 million users and was used by 62% of the Fortune 
 |---|---|---|---|
 | Users | 100 million | 2026 | Company, via AI Magazine |
 | Fortune 100 using Notion | 62% | 2026 | Company, via AI Magazine |
-| Annual revenue | passed ₹4,650 crore | September 2025 | Company statement |
-| Annual recurring revenue | passed ₹5,580 crore | Reported late 2025 to August 2026 | Forbes; The Information |
-| ARR estimate | ₹8,045 crore (up 82%) | July 2026 | Sacra estimate |
-| Valuation | ₹1.02 lakh crore, after a ₹2,511 crore employee tender | January 2026 | Company, via press |
-| Revenue per user | about ₹560 a year | 2025 to 2026 | BitsFromBytes estimate |
+| Annual revenue | passed $500 million | September 2025 | Company statement |
+| Annual recurring revenue | passed $600 million | Reported late 2025 to August 2026 | Forbes; The Information |
+| ARR estimate | $865 million (up 82%) | July 2026 | Sacra estimate |
+| Valuation | $11 billion, after a $270 million employee tender | January 2026 | Company, via press |
+| Revenue per user | about $6 a year | 2025 to 2026 | BitsFromBytes estimate |
 | Custom Agents built | more than 1 million in two months | Early 2026 | Company, via AI Magazine |
 
 ## Why did the first Notion fail?
@@ -66,13 +65,13 @@ Individuals brought Notion to work, teams adopted it as a wiki or project tracke
 
 ## How does Notion make money?
 
-Notion makes money mainly from per-seat subscriptions: a free plan for individuals, then Plus, Business and Enterprise plans priced per member per month. AI features were first sold as an add-on, then bundled into higher plans. In May 2026 Notion added a second revenue line: credits at about ₹930 per 1,000, consumed by its Custom Agents each time they run.
+Notion makes money mainly from per-seat subscriptions: a free plan for individuals, then Plus, Business and Enterprise plans priced per member per month. AI features were first sold as an add-on, then bundled into higher plans. In May 2026 Notion added a second revenue line: credits at about $10 per 1,000, consumed by its Custom Agents each time they run.
 
 Notion said more than half of its annual recurring revenue in 2025 came from customers using AI features, double the share in 2024.
 
 ## The monetisation gap
 
-Notion’s challenge is that it earns little from each user compared with its seat prices. BitsFromBytes divided Notion’s reported revenue by its 100 million users and got about ₹560 per user per year, less than one month of a single paid seat. Most users are on the free plan, often as individuals with no plan to upgrade.
+Notion’s challenge is that it earns little from each user compared with its seat prices. BitsFromBytes divided Notion’s reported revenue by its 100 million users and got about $6 per user per year, less than one month of a single paid seat. Most users are on the free plan, often as individuals with no plan to upgrade.
 
 That is the flip side of the flexibility that made Notion spread. A tool that is useful for a grocery list is easy to start and easy never to pay for. Sacra’s estimate of ARR growing 82% in the year to July 2026 suggests AI is helping close the gap, but the estimate is not a company figure.
 
@@ -115,7 +114,7 @@ Notion said it had 100 million users in 2026.
 
 ### What is Notion worth?
 
-About ₹1.02 lakh crore, based on an employee share sale in January 2026.
+About $11 billion, based on an employee share sale in January 2026.
 
 ### Who are Notion’s competitors?
 

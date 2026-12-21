@@ -16,7 +16,7 @@ heroImageBrief: "Waterfall from $0.88 to $0.14 per million tokens, bars for cach
 supportingImageBrief: "Two prompt layouts side by side, stable block shaded as cached"
 ---
 
-On OpenRouter, the average price of a million paid tokens fell from $0.88 in early January 2026 to $0.14 by late November, an 84% drop (roughly ₹82 to ₹13). Paid token volume grew 52 times. Paid spending grew only 8.4 times.
+On OpenRouter, the average price of a million paid tokens fell from $0.88 in early January 2026 to $0.14 by late November, an 84% drop. Paid token volume grew 52 times. Paid spending grew only 8.4 times.
 
 Most of that drop came from choices developers made, chiefly caching and switching to open-weight models. Model makers cutting list prices explains very little. So the question for anyone running AI agents in production is practical: is it cheaper to redesign how your agent reuses context, or to switch to a cheaper model? And does either one lower what you pay for a finished, correct job?
 
@@ -82,7 +82,7 @@ The providers to watch are OpenRouter, Anthropic, OpenAI, Google and independent
 
 ### How much did AI token prices fall in 2026?
 
-On OpenRouter, the blended price per million paid tokens fell 84% in 2026, from $0.88 in the week of January 5 to $0.14 in the week of November 23, roughly ₹82 to ₹13. Over the same period paid tokens grew 52 times and paid spending grew 8.4 times, according to OpenRouter’s State of AI 2026 report.
+On OpenRouter, the blended price per million paid tokens fell 84% in 2026, from $0.88 in the week of January 5 to $0.14 in the week of November 23. Over the same period paid tokens grew 52 times and paid spending grew 8.4 times, according to OpenRouter’s State of AI 2026 report.
 
 ### What caused the drop in AI token prices?
 

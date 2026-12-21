@@ -1,34 +1,35 @@
 ---
 title: "ChatGPT Go After the Free Year: Why India’s Fourth Bill Matters More Than the First"
 seoTitle: "ChatGPT Go India Renewal: What Happens After the Free Year"
-description: "ChatGPT Go’s free year in India renews at ₹399 a month. How to check or cancel, what the ₹99 offer covers, and why the fourth bill reveals real demand."
+description: "ChatGPT Go’s free year in India renews at $4.29 a month. How to check or cancel, what the $1.06 offer covers, and why the fourth bill reveals real demand."
 slug: "chatgpt-go-india-renewal-fourth-bill"
 order: 2
 date: "2026-12-18"
 updated: "2026-12-18"
 author: "Anamika Nayak"
 primaryKeyword: "ChatGPT Go India renewal"
-keywords: ["ChatGPT Go ₹399", "ChatGPT Go free year ends", "cancel ChatGPT Go", "ChatGPT Go ₹99 offer", "Google AI Pro Jio"]
+keywords: ["ChatGPT Go price", "ChatGPT Go free year ends", "cancel ChatGPT Go", "ChatGPT Go discount offer", "Google AI Pro Jio"]
 searchIntent: "Informational and navigational (how to cancel), with an analysis layer"
 schema: "Article + FAQPage + HowTo (cancel steps)"
 related: ["ai-shopping-conversion-incrementality", "salesforce-agentic-work-units-growth", "ai-cost-per-successful-task"]
 heroImageBrief: "Path diagram: free year, discount, then full price, free tier or competing bundle"
 supportingImageBrief: "Phone screenshot mock-up of a subscription settings page with the renewal date highlighted"
+note: "Prices converted from rupees at 93 per US dollar"
 ---
 
-OpenAI made ChatGPT Go free for a year in India from November 4, 2025. Those free years are now running out, and each one renews at ₹399 a month unless the user cancels. Some users are being offered a discount for their first three paid months. That makes the first payment a poor signal of who values the product. The bill that tells you is the fourth one.
+OpenAI made ChatGPT Go free for a year in India from November 4, 2025. Those free years are now running out, and each one renews at $4.29 a month unless the user cancels. Some users are being offered a discount for their first three paid months. That makes the first payment a poor signal of who values the product. The bill that tells you is the fourth one.
 
 This post covers what happens when the free year ends, how to check or cancel your renewal, and how to tell which Indian users will keep paying full price for an AI assistant.
 
 ## What happens when the ChatGPT Go free year ends?
 
-When the ChatGPT Go free year ends in India, the plan renews as a paid monthly subscription at the standard price of ₹399 per month, if renewal is switched on. Users who do not want to pay must cancel through the provider they subscribed with (ChatGPT, Google Play or Apple) at least 24 hours before the renewal date. A payment already processing may still go through.
+When the ChatGPT Go free year ends in India, the plan renews as a paid monthly subscription at the standard price of $4.29 per month, if renewal is switched on. Users who do not want to pay must cancel through the provider they subscribed with (ChatGPT, Google Play or Apple) at least 24 hours before the renewal date. A payment already processing may still go through.
 
-OpenAI’s help centre also describes a continuation offer for some users: a discounted price covering three paid billing periods. NewsBytes reported the discount at ₹99 against the usual ₹399. The offer is available on the web and Android but not on the iOS app, and accepting it does not restart the free year.
+OpenAI’s help centre also describes a continuation offer for some users: a discounted price covering three paid billing periods. NewsBytes reported the discount at $1.06 against the usual $4.29. The offer is available on the web and Android but not on the iOS app, and accepting it does not restart the free year.
 
 ## How to check or cancel your ChatGPT Go renewal
 
-You can check your ChatGPT Go renewal from the account of whichever provider billed you. Find the trial end date, whether auto-renew is on, and the amount of the next payment. Cancel at least 24 hours before renewal to avoid the ₹399 charge. If you already cancelled but still have Go access, your subscription simply has not ended yet.
+You can check your ChatGPT Go renewal from the account of whichever provider billed you. Find the trial end date, whether auto-renew is on, and the amount of the next payment. Cancel at least 24 hours before renewal to avoid the $4.29 charge. If you already cancelled but still have Go access, your subscription simply has not ended yet.
 
 1.  Open the subscription in ChatGPT, Google Play or the Apple App Store, depending on where you signed up.
 
@@ -40,7 +41,7 @@ You can check your ChatGPT Go renewal from the account of whichever provider bil
 
 ## Why is the fourth bill the real test?
 
-The fourth bill is the first full-price decision for anyone who accepted the three-month discount. Bill one can reflect autopay inertia or a forgotten reminder. Bills two and three reflect a temporary discount. Only bill four asks a discount taker to pay ₹399 knowingly. Counting first payments overstates retention, because it mixes deliberate payers with people who forgot to cancel.
+The fourth bill is the first full-price decision for anyone who accepted the three-month discount. Bill one can reflect autopay inertia or a forgotten reminder. Bills two and three reflect a temporary discount. Only bill four asks a discount taker to pay $4.29 knowingly. Counting first payments overstates retention, because it mixes deliberate payers with people who forgot to cancel.
 
 I call this **the fourth-bill test**: report full-price active payers per 100 original trialists, and separately per 100 discount takers, at the fourth billing date. It strips out both inertia and promotion.
 
@@ -48,7 +49,7 @@ The timing matters for India’s AI market. OpenAI identified India as its large
 
 ## Which Indian users will keep paying for ChatGPT Go?
 
-Users with a recurring work or study task are more likely to keep paying ChatGPT Go’s full ₹399 than users who simply open the app often. A student drafting weekly assignments or a freelancer writing client proposals has a reason to pay every month. A casual user with high app opens may be satisfied by a free tier or a telecom bundle.
+Users with a recurring work or study task are more likely to keep paying ChatGPT Go’s full $4.29 than users who simply open the app often. A student drafting weekly assignments or a freelancer writing client proposals has a reason to pay every month. A casual user with high app opens may be satisfied by a free tier or a telecom bundle.
 
 This is a testable claim. Compare a model that predicts full-price retention from usage frequency alone with one that also adds task type, on users the model has not seen. If task type adds little predictive power and full-price retention stays high after the discount ends, the claim weakens and broad standalone subscriptions look healthy.
 
@@ -74,7 +75,7 @@ The ChatGPT Go free year ends 12 months after each user redeemed it. The promoti
 
 ### How much does ChatGPT Go cost after the free year?
 
-ChatGPT Go costs ₹399 per month after the free year, the standard Indian price since its August 2025 launch. Renewal is automatic if it is switched on. Some users see a continuation offer that discounts three paid billing periods, reported at ₹99, before the price returns to ₹399.
+ChatGPT Go costs $4.29 per month after the free year, the standard Indian price since its August 2025 launch. Renewal is automatic if it is switched on. Some users see a continuation offer that discounts three paid billing periods, reported at $1.06, before the price returns to $4.29.
 
 ### Is the ChatGPT Go discount offer available on iPhone?
 
@@ -82,7 +83,7 @@ The ChatGPT Go continuation discount is offered to selected users on the web and
 
 ### Does accepting the discount restart the free year?
 
-Accepting the ChatGPT Go continuation offer does not restart the original free year. It is a paid subscription discount covering three billing periods. After those three periods, the subscription renews at the standard ₹399 a month unless you cancel at least 24 hours before the billing date.
+Accepting the ChatGPT Go continuation offer does not restart the original free year. It is a paid subscription discount covering three billing periods. After those three periods, the subscription renews at the standard $4.29 a month unless you cancel at least 24 hours before the billing date.
 
 ### How do I stop being charged for ChatGPT Go?
 
@@ -92,7 +93,7 @@ To stop being charged for ChatGPT Go, cancel through the provider you subscribed
 
 - [ChatGPT Go India trial renewals and continuation offers](https://help.openai.com/en/articles/20001631), OpenAI Help Center
 
-- [OpenAI offers eligible Indian ChatGPT Go users a ₹99 renewal](https://www.newsbytesapp.com/news/science/openai-offers-eligible-indian-chatgpt-go-users-rs99-3-month-renewal/tldr), NewsBytes
+- [OpenAI offers eligible Indian ChatGPT Go users a discounted renewal](https://www.newsbytesapp.com/news/science/openai-offers-eligible-indian-chatgpt-go-users-rs99-3-month-renewal/tldr), NewsBytes
 
 - [When India’s free AI offers end and what they cost after](https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01), Business Today, December 1, 2026
 

@@ -1,5 +1,5 @@
 ---
-title: "How Canva Grew: Templates, SEO and the Free Plan Behind a ₹37,200 Crore Business"
+title: "How Canva Grew: Templates, SEO and the Free Plan Behind a $4 Billion Business"
 seoTitle: "How Canva Grew: Templates, SEO and the Free Plan"
 description: "How Canva grew to 265 million monthly users: the Fusion Books test, template pages that rank in Google, a free plan that converts, and the AI shift now testing all three."
 slug: "canva-growth-strategy"
@@ -10,14 +10,13 @@ keywords: ["canva business model", "canva seo strategy", "canva programmatic seo
 searchIntent: "Informational, with marketers and SEOs as a large share (they want the replicable tactic)"
 schema: "Article + FAQPage"
 related: ["notion-growth-strategy", "duolingo-growth-strategy", "figma-growth-strategy"]
-note: "Money converted at ₹93 per US dollar"
 infographic: "canva-growth-strategy-infographic.png"
-infographicAlt: "Infographic with the Canva logo. Canva key numbers. Monthly active users: 265 million+ (up 20% in a year), end of 2025. Paid users: 31 million+, end of 2025. Annual recurring revenue: about ₹37,200 crore, end of 2025. Canva on the WLMC lens. Wedge: Template-first editing for non-designers. Loop: Search query to template page to free design to shared design. Moat: Template and media library, localised page inventory, brand kits in teams. Ceiling: AI tools that produce the finished design without a template. Money converted at ₹93 per US dollar."
+infographicAlt: "Infographic with the Canva logo. Canva key numbers. Monthly active users: 265 million+ (up 20% in a year), end of 2025. Paid users: 31 million+, end of 2025. Annual recurring revenue: about $4 billion, end of 2025. Canva on the WLMC lens. Wedge: Template-first editing for non-designers. Loop: Search query to template page to free design to shared design. Moat: Template and media library, localised page inventory, brand kits in teams. Ceiling: AI tools that produce the finished design without a template."
 ---
 
 Type “resume template” or “birthday invitation” into Google and there is a good chance a Canva page sits near the top. That page shows you a grid of finished designs. Click one and you are editing it in your browser before you have made an account. Most of Canva’s growth story is in those three seconds.
 
-The company reported more than 265 million monthly active users and over 31 million paid users at the end of 2025, and about ₹37,200 crore in annual recurring revenue. It got there from Perth, without a big ad budget for most of its life, by building a search engine for design jobs and putting a free editor behind every result.
+The company reported more than 265 million monthly active users and over 31 million paid users at the end of 2025, and about $4 billion in annual recurring revenue. It got there from Perth, without a big ad budget for most of its life, by building a search engine for design jobs and putting a free editor behind every result.
 
 ## Canva key numbers
 
@@ -25,11 +24,11 @@ The company reported more than 265 million monthly active users and over 31 mill
 |---|---|---|---|
 | Monthly active users | 265 million+ (up 20% in a year) | End of 2025 | Company, via TechCrunch |
 | Paid users | 31 million+ | End of 2025 | Company, via TechCrunch |
-| Annual recurring revenue | about ₹37,200 crore | End of 2025 | COO Cliff Obrecht, via TechCrunch |
-| Revenue for the year | about ₹32,550 crore | 2025 | Canva 2025 recap, via Sacra |
-| B2B revenue | nearly ₹4,650 crore | Early 2026 | Cliff Obrecht, via Entrepreneur India |
+| Annual recurring revenue | about $4 billion | End of 2025 | COO Cliff Obrecht, via TechCrunch |
+| Revenue for the year | about $3.5 billion | 2025 | Canva 2025 recap, via Sacra |
+| B2B revenue | nearly $500 million | Early 2026 | Cliff Obrecht, via Entrepreneur India |
 | AI and website tool users | 10 million+ monthly | Early 2026 | Company, via TechCrunch |
-| Valuation | ₹3.25 lakh crore (estimate, revised down from ₹3.9 lakh crore) | August 2026 | Sacra estimate |
+| Valuation | $35 billion (estimate, revised down from $42 billion) | August 2026 | Sacra estimate |
 
 ## What problem did Canva solve?
 
@@ -63,7 +62,7 @@ The same page template, translated and filled with local templates, opens a new 
 
 Canva makes money mainly from subscriptions. The free plan covers most basic needs; Canva Pro adds premium templates, stock media, brand kits and more AI usage; Canva Teams and Enterprise add shared brand controls, admin tools and security. A small share of users pay, but the free base is huge, so even a modest conversion rate produces large revenue.
 
-Rough arithmetic using Canva’s own figures: 31 million paid users out of 265 million monthly users is about 12%. That is high for a consumer freemium product, and it suggests the free plan is doing its job as a funnel rather than a substitute. The business side is newer. Cliff Obrecht said in early 2026 that nearly ₹4,650 crore of revenue came from B2B, and SaaStr reported that segment growing about 100% a year.
+Rough arithmetic using Canva’s own figures: 31 million paid users out of 265 million monthly users is about 12%. That is high for a consumer freemium product, and it suggests the free plan is doing its job as a funnel rather than a substitute. The business side is newer. Cliff Obrecht said in early 2026 that nearly $500 million of revenue came from B2B, and SaaStr reported that segment growing about 100% a year.
 
 Canva also says it is profitable on a free-cash-flow basis, which is rare for a company growing this fast and part of why it has been able to wait on an IPO.
 
@@ -71,7 +70,7 @@ Canva also says it is profitable on a free-cash-flow basis, which is rare for a 
 
 AI gave Canva new features and a new threat at the same time. On one side, Canva reported more than 800 million AI tool uses a month by the end of 2025 and launched Canva AI 2.0, an agent that plans and builds designs, in April 2026. On the other, chatbots can now produce a finished image from the same query that used to send people to a Canva template page.
 
-The tension shows up in two facts that point opposite ways. SaaStr reported that Canva is one of the top 10 domains ChatGPT sends traffic to, and TechCrunch framed Canva’s ₹37,200 crore milestone around rising LLM referral traffic. Meanwhile Sacra, a research firm, estimated in 2026 that Canva’s ARR growth had stalled for the year to date and that its private valuation had been revised down to about ₹3.25 lakh crore. Sacra’s figures are estimates, not company disclosures, and Canva has not confirmed them.
+The tension shows up in two facts that point opposite ways. SaaStr reported that Canva is one of the top 10 domains ChatGPT sends traffic to, and TechCrunch framed Canva’s $4 billion milestone around rising LLM referral traffic. Meanwhile Sacra, a research firm, estimated in 2026 that Canva’s ARR growth had stalled for the year to date and that its private valuation had been revised down to about $35 billion. Sacra’s figures are estimates, not company disclosures, and Canva has not confirmed them.
 
 My read: Canva’s search engine was built on one assumption, that people search for a template and then edit it. AI lets people skip to the result. The question for 2027 is whether Canva becomes the place people finish and fix AI output, or whether the chatbot window becomes good enough that they never leave it.
 

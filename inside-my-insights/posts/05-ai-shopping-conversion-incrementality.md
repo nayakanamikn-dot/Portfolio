@@ -16,7 +16,7 @@ heroImageBrief: "Three stat tiles: +91% AI visits, +72% conversion, +103% revenu
 supportingImageBrief: "Funnel splitting AI-referred buyers into new and repeat, with a question mark on the new branch"
 ---
 
-US shoppers spent a record $15.6 billion online on Cyber Monday 2026 (about ₹1.45 lakh crore), according to Adobe. Traffic from AI chat services and AI browsers to retail sites rose 91% year over year. Those AI-referred visitors converted 72% better than other traffic and brought in 103% more revenue per visit.
+US shoppers spent a record $15.6 billion online on Cyber Monday 2026, according to Adobe. Traffic from AI chat services and AI browsers to retail sites rose 91% year over year. Those AI-referred visitors converted 72% better than other traffic and brought in 103% more revenue per visit.
 
 Those numbers will end up in a lot of marketing budget decks. Before they do, retailers should ask one question: did the AI assistant persuade a new customer to buy, or did it collect the final click from someone who had already decided?
 

@@ -16,7 +16,7 @@ heroImageBrief: "Zone map shaded by forecast data center load, with the $325 cap
 supportingImageBrief: "Table graphic: forecast versus realized load by zone, delayed scenarios highlighted"
 ---
 
-PJM Interconnection, the grid operator serving 13 US states and Washington, DC, buys electricity capacity three years ahead. In its July 2026 auction, its independent market monitor estimated that existing and forecast data center demand added about $6.27 billion (roughly ₹58,300 crore) to capacity revenue for the 2028/29 delivery year.
+PJM Interconnection, the grid operator serving 13 US states and Washington, DC, buys electricity capacity three years ahead. In its July 2026 auction, its independent market monitor estimated that existing and forecast data center demand added about $6.27 billion to capacity revenue for the 2028/29 delivery year.
 
 Much of that demand comes from data centers that are not built yet. Some will arrive late, some will run below plan and some will never connect. The next auction’s results, for 2029/30, are scheduled for December 22, 2026. This post explains what ratepayers are paying for in advance, and why the more useful question concerns forecast error.
 
@@ -24,7 +24,7 @@ Much of that demand comes from data centers that are not built yet. Some will ar
 
 Data centers affect PJM’s capacity auction by raising the load forecast that sets how much capacity PJM must buy. A higher forecast pushes the auction toward scarcity and higher prices. Monitoring Analytics, PJM’s market monitor, modeled the 2028/29 auction with and without data center load and found about $6.27 billion more in capacity revenue when all data center demand was included.
 
-The 2028/29 auction, held in July 2026, cleared at the price cap of $325 per MW-day (about ₹30,225) across PJM’s footprint and procured 138,318 MW. It still fell 6,831 MW short of the reliability requirement. The auction cost $16.4 billion (about ₹1.53 lakh crore); without the price cap, PJM estimates it would have cost $29.7 billion.
+The 2028/29 auction, held in July 2026, cleared at the price cap of $325 per MW-day across PJM’s footprint and procured 138,318 MW. It still fell 6,831 MW short of the reliability requirement. The auction cost $16.4 billion; without the price cap, PJM estimates it would have cost $29.7 billion.
 
 The monitor has estimated that data center growth added more than $23.1 billion to capacity revenues across the three earlier auctions, for 2025/26 through 2027/28. It has also called the uncertainty in data center load forecasts “extreme.”
 
@@ -72,7 +72,7 @@ The organizations to watch are PJM, Monitoring Analytics, AEP, Dominion Energy, 
 
 ### How much do data centers add to PJM capacity costs?
 
-PJM’s market monitor estimated that existing and forecast data center demand added about $6.27 billion, roughly ₹58,300 crore, to capacity revenue in the 2028/29 auction. Across the three earlier auctions, it estimated data center growth added more than $23.1 billion. Cumulatively, the effect approaches $30 billion.
+PJM’s market monitor estimated that existing and forecast data center demand added about $6.27 billion to capacity revenue in the 2028/29 auction. Across the three earlier auctions, it estimated data center growth added more than $23.1 billion. Cumulatively, the effect approaches $30 billion.
 
 ### When are the PJM 2029/2030 auction results?
 
