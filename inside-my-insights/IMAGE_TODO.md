@@ -282,3 +282,123 @@ No brief yet.
 **Infographic on the page**
 
 /insights/img/atlassian-business-model-infographic.png (1296 x 1620), shown after the introduction, with the alt text from `infographicAlt`.
+
+## 21. Google’s $1 Billion Lesson: An AI Feature You Can’t Switch Off Is a Product Risk
+
+Page: /insights/google-ai-default-on-consent (source: posts/21-google-ai-default-on-consent.md)
+
+**Hero image brief**
+
+Timeline: April 2025 notice change, May 2025 rollout to under-13s, November 2026 'deeply integrated' position, December 2026 settlement and reversal
+
+**Supporting image brief**
+
+Two architecture sketches: AI fused into Search versus AI as a separable layer with a switch
+
+## 22. Will Product Managers Disappear by 2030? What Two 2026 Surveys Actually Show
+
+Page: /insights/product-manager-role-2030 (source: posts/22-product-manager-role-2030.md)
+
+**Hero image brief**
+
+Two numbers side by side: 97% say AI made them more productive, 64% say it improved product outcomes
+
+**Supporting image brief**
+
+Diagram of a 12-person team building one product versus 12 product builders each shipping one
+
+## 23. Fewer Websites Block ChatGPT Agents Now. Is Your Product Ready for Visitors That Aren’t People?
+
+Page: /insights/chatgpt-agents-website-access (source: posts/23-chatgpt-agents-website-access.md)
+
+**Hero image brief**
+
+A product page seen two ways: the human view, and the agent view as structured fields and actions
+
+**Supporting image brief**
+
+Decision tree: verify signature, then allow browse, allow cart, require human approval at checkout
+
+## 24. Where Should an AI Agent Stop and Ask? Confirmation Design in Gemini Agent and ChatGPT Skydive
+
+Page: /insights/ai-agent-confirmation-design (source: posts/24-ai-agent-confirmation-design.md)
+
+**Hero image brief**
+
+Matrix: reversible versus irreversible on one axis, private versus visible to others on the other, with confirmation rules in each cell
+
+**Supporting image brief**
+
+Bar chart: prose warning prevented 7 of 192 net violations, tool gate prevented 349 of 349
+
+## 25. Google’s Gemini Titanium Found 140 Unknown Chrome Bugs. The Hard Part Is Now Patching Them
+
+Page: /insights/gemini-titanium-ai-vulnerability-discovery (source: posts/25-gemini-titanium-ai-vulnerability-discovery.md)
+
+**Hero image brief**
+
+Funnel: vulnerabilities found, triaged, patched, shipped, with the widest drop between found and patched
+
+**Supporting image brief**
+
+Comparison: 370+ agent-hours with zero critical findings versus 15 minutes to a full bypass in Wiz’s test
+
+## 26. A 27-Billion-Parameter Assistant in 6GB: What Local AI Models Change for Product Teams
+
+Page: /insights/local-6gb-assistant-model (source: posts/26-local-6gb-assistant-model.md)
+
+**Hero image brief**
+
+Two file blocks to scale: 53.8 GB full precision versus 6.16 GB compressed
+
+**Supporting image brief**
+
+Benchmark bars: Loyal 6GB versus its base model on IFEval, tau2-bench and BFCL v4, with multi-turn tool calling highlighted as the weak spot
+
+## 27. Why Adobe Added an Off Switch for Generative AI, Even Though Users Love It
+
+Page: /insights/adobe-generative-ai-off-switch (source: posts/27-adobe-generative-ai-off-switch.md)
+
+**Hero image brief**
+
+Photoshop preferences panel mock-up with the 'Enable generative AI features' checkbox, greyed-out Generative Fill beside a still-active Select Subject
+
+**Supporting image brief**
+
+Rollout timeline: Camera Raw earlier in 2026, Photoshop and Lightroom in December, Illustrator and InDesign in January, Premiere and After Effects in spring
+
+## 28. Why HeyGen Gave Away a Video Editor Built for AI Agents
+
+Page: /insights/heygen-hyperframes-open-source-video (source: posts/28-heygen-hyperframes-open-source-video.md)
+
+**Hero image brief**
+
+Split view: an HTML composition with data-start and data-duration attributes on the left, the rendered video frame on the right
+
+**Supporting image brief**
+
+Open-core diagram: free framework and agent skills at the base, paid cloud render and Studio Pro above
+
+## 29. An AI Agent Can Now Work for 24 Hours. Who Manages the Project?
+
+Page: /insights/persistent-ai-agents-project-management (source: posts/29-persistent-ai-agents-project-management.md)
+
+**Hero image brief**
+
+A 24-hour timeline for one agent run with checkpoints every few hours, a budget line and a stop condition marker
+
+**Supporting image brief**
+
+One-page agent run charter template: goal, acceptance test, budget, checkpoints, stop rules, owner
+
+## 30. AI Hasn’t Moved Unemployment Yet. The Changes Are Happening Underneath
+
+Page: /insights/anthropic-economic-index-ai-jobs-december-2026 (source: posts/30-anthropic-economic-index-ai-jobs-december-2026.md)
+
+**Hero image brief**
+
+Two lines since 2022: output per hour up 20% in AI-exposed industries versus 3% elsewhere, with unemployment flat underneath
+
+**Supporting image brief**
+
+Bar: four-year computing enrollment down just under 20% from its 2024 peak, with health and engineering rising
