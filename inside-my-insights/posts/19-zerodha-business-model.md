@@ -11,6 +11,8 @@ searchIntent: "Informational; Indian founders, finance students, retail investor
 schema: "Article + FAQPage"
 related: ["stripe-growth-strategy", "canva-growth-strategy", "atlassian-business-model"]
 note: "All figures in rupees as reported"
+infographic: "zerodha-business-model-infographic.png"
+infographicAlt: "Infographic with the Zerodha logo. Zerodha key numbers. Net profit: ₹4,283 crore (up about 1.2%), FY26 (April 2025 to March 2026). Assets held by customers: ₹9.05 lakh crore, FY26. Advertising spend: none for most of its history, 2010 onward. Zerodha on the WLMC lens. Wedge: A flat ₹20 fee, then free equity delivery trades. Loop: Varsity and word of mouth bring learners; learners become customers and recommend it. Moat: Trust, low costs, a fast trading platform, ₹9.05 lakh crore in customer assets. Ceiling: Reliance on active trading income, regulation, mass-market rivals such as Groww. All figures in rupees as reported."
 ---
 
 “It took us five years to get to our first 60,000 accounts until we went zero brokerage,” Nithin Kamath told Entrepreneur India. Zerodha opened in 2010 with a cheap flat fee, a decent product and almost no customers. In December 2015 it stopped charging brokerage on equity delivery trades. Within a few years it was India’s largest broker.

@@ -120,6 +120,9 @@
 #anamika-portfolio .prose th, #anamika-portfolio .prose td { min-width:6.5em; }
 #anamika-portfolio .prose th.nw, #anamika-portfolio .prose td.nw { white-space:nowrap; }
 #anamika-portfolio .prose tr:last-child td { border-bottom:0; }
+/* A post's infographic: one image after the introduction, only on posts that list one. width and height in the HTML keep its space while it loads. */
+#anamika-portfolio .prose .insight-figure { margin:1.8em 0 0; }
+#anamika-portfolio .prose .insight-figure img { display:block; width:100%; height:auto; border:1px solid #ccc4b5; border-radius:7px; }
 
 #anamika-portfolio .prose .faq h3 { margin-top:26px; padding-top:24px; border-top:1px solid #ccc4b5; }
 #anamika-portfolio .prose .faq h2+h3 { margin-top:0; padding-top:0; border-top:0; }

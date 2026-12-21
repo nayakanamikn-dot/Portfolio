@@ -11,6 +11,8 @@ searchIntent: "Informational; developer-tool founders, fintech PMs"
 schema: "Article + FAQPage"
 related: ["cursor-ai-growth", "atlassian-business-model", "zerodha-business-model"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "stripe-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Stripe logo. Stripe key numbers. Total volume on Stripe: ₹176.7 lakh crore (up 34%), about 1.6% of world GDP, 2025. Businesses served: more than 5 million, directly or via platforms, 2025. Share of Dow Jones companies using Stripe: 90%, 2025. Stripe on the WLMC lens. Wedge: A payments API developers could set up in an afternoon. Loop: Developers carry Stripe between jobs; startups grow up on it; Atlas brings in founders at incorporation. Moat: Bundle of Billing, Tax, Radar and Connect; data from ₹176.7 lakh crore of volume for fraud models. Ceiling: Payment fees under price pressure from rivals and new rails. Money converted at ₹93 per US dollar."
 ---
 
 In 2010, accepting card payments on a website meant applying for a merchant account, signing up with a payment gateway, dealing with a bank and often waiting weeks. Patrick and John Collison reduced the developer’s part of that to a few lines of code that could be pasted into a site. Stripe launched publicly in 2011.

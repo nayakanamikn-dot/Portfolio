@@ -7,11 +7,11 @@
 //
 // It does not trust the generator: it reads the committed HTML back with its own small parser and compares it with the Markdown
 // and with the site's own stylesheet. Exit code 0 means no errors.
-import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { closeSync, existsSync, openSync, readFileSync, readSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { findStale, generateAll } from './build.mjs';
-import { AUTHOR, BuildError, HERE, INTRO, LINKEDIN_URL, SECTION_PATH, SECTION_TITLE, SITE, formatDate, loadMore, parseArgs } from './lib.mjs';
+import { AUTHOR, BuildError, HERE, IMG_DIR, INTRO, LINKEDIN_URL, SECTION_PATH, SECTION_TITLE, SITE, formatDate, loadMore, parseArgs } from './lib.mjs';
 import { INDEX_DESCRIPTION, INDEX_TITLE } from './templates.mjs';
 
 const opts = parseArgs(process.argv.slice(2));
@@ -131,6 +131,19 @@ const textOf = (n, where = '') => {
 const squash = (s) => s.replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
 const wordsOf = (s) => s.replace(/\u00a0/g, ' ').split(/\s+/).filter(Boolean);
 const metaContent = (doc, key, val) => first(doc, (e) => e.tag === 'meta' && e.attrs[key] === val)?.attrs.content;
+// The size a PNG really has, read from its own header (null if the file is not a PNG).
+function pngHeader(path) {
+  const b = Buffer.alloc(24);
+  const fd = openSync(path, 'r');
+  try {
+    readSync(fd, b, 0, 24, 0);
+  } finally {
+    closeSync(fd);
+  }
+  if (b.toString('hex', 0, 8) !== '89504e470d0a1a0a' || b.toString('latin1', 12, 16) !== 'IHDR') return null;
+  return { width: b.readUInt32BE(16), height: b.readUInt32BE(20) };
+}
+const IMG_MAX_KB = 300; // an infographic heavier than this slows the page down for little gain
 
 // Independent of markdown-it: the words a reader should see, taken from the Markdown with plain regular expressions.
 function markdownWords(body) {
@@ -368,8 +381,29 @@ section('Posts: head, header, text, structure', () => {
     const wantQ = (p.body.split(/^## FAQ$/m)[1] || '').split(/^## /m)[0].match(/^### .+$/gm) || [];
     if (questions.length !== wantQ.length || !questions.length) at(`FAQ has ${questions.length} visible questions, the Markdown has ${wantQ.length}`);
     if (faq && !faq.children.some((c) => c.tag === 'p')) at('FAQ answers are not visible paragraphs');
-    // no images yet, and the briefs never appear
-    if (byTag(doc, 'img').length) at('a post page has an image, but the section is typographic only for now');
+    // images: none, except the post's own infographic, straight after the introduction. The briefs never appear.
+    const imgs = byTag(doc, 'img');
+    if (!p.infographic) {
+      if (imgs.length) at('a post page has an image, but the post lists no infographic');
+    } else {
+      const figs = all(doc, (e) => e.tag === 'figure');
+      const img = imgs[0];
+      const blocks = prose.children.filter((c) => c.type === 'el');
+      const file = join(root, IMG_DIR, p.infographic);
+      const size = existsSync(file) ? pngHeader(file) : null;
+      if (imgs.length !== 1 || figs.length !== 1 || img.parent !== figs[0] || !hasClass(figs[0], 'insight-figure') || figs[0].children.some((c) => c.type === 'el' && c !== img) || squash(textOf(figs[0]))) {
+        at('the infographic must be the page\'s only image, alone in one <figure class="insight-figure">');
+      } else {
+        if (!hasClass(blocks[0] || { attrs: {} }, 'lead') || blocks[1] !== figs[0]) at('the infographic must come straight after the introduction');
+        const want = { src: `${SECTION_PATH}/img/${p.infographic}`, alt: p.infographicAlt, loading: 'lazy', decoding: 'async', ...(size ? { width: String(size.width), height: String(size.height) } : {}) };
+        for (const [k, v] of Object.entries(want)) if (img.attrs[k] !== v) at(`the infographic's ${k} is "${String(img.attrs[k]).slice(0, 60)}", expected "${v.slice(0, 60)}"`);
+      }
+      if (!size) at(`${IMG_DIR}/${p.infographic} is missing or is not a PNG`);
+      else if (statSync(file).size > IMG_MAX_KB * 1024) at(`${IMG_DIR}/${p.infographic} weighs ${Math.round(statSync(file).size / 1024)} KB, more than ${IMG_MAX_KB} KB`);
+      const alt = p.infographicAlt || '';
+      if (alt.trim().length < 40) at('the infographic alt text is too short to describe it');
+      if (alt.includes('\u2014')) at('the infographic alt text contains an em dash');
+    }
     const fullText = squash(textOf(doc));
     for (const brief of [p.heroImageBrief, p.supportingImageBrief].filter(Boolean)) if (fullText.includes(brief.slice(0, 60))) at('an image brief is rendered on the page');
     // closing call to action
@@ -428,6 +462,14 @@ section('Structured data (JSON-LD)', () => {
         err(rel, 'the post has no date, but its Article carries datePublished or dateModified');
       }
       if (a.author?.name !== AUTHOR) err(rel, 'Article.author.name is wrong');
+      if (p.infographic) {
+        const file = join(root, IMG_DIR, p.infographic);
+        const size = existsSync(file) ? pngHeader(file) : null;
+        const im = a.image || {};
+        if (im['@type'] !== 'ImageObject' || im.url !== `${SITE}${SECTION_PATH}/img/${p.infographic}` || !size || im.width !== size.width || im.height !== size.height) err(rel, 'Article.image does not match the infographic');
+      } else if ('image' in a) {
+        err(rel, 'Article.image is set, but the post has no infographic');
+      }
       if (a.mainEntityOfPage?.['@id'] !== p.url) err(rel, 'Article.mainEntityOfPage is not the canonical URL');
     }
     if (f) {
@@ -551,6 +593,20 @@ section('Home pages: nav and footer links', () => {
   if (!/\.site-footer \.footer-link \{/.test(baseCss)) err('dist/styles.css', 'footer-link style missing');
   if (!/\.site-footer \.footer-link \{/.test(rootIndex)) err('index.html', 'footer-link style missing from the inline stylesheet');
   return '2 pages';
+});
+
+// ---------------------------------------------------------------- 7b. the infographics folder
+section('Infographics in insights/img', () => {
+  const dir = join(root, IMG_DIR);
+  const files = existsSync(dir) ? readdirSync(dir).filter((f) => !f.startsWith('.')) : [];
+  const used = new Map();
+  for (const p of posts) if (p.infographic) used.set(p.infographic, (used.get(p.infographic) || []).concat(p.slug));
+  for (const [f, slugs] of used) if (slugs.length > 1) err(`${IMG_DIR}/${f}`, `is used by ${slugs.length} posts (${slugs.join(', ')}); each post gets its own`);
+  for (const f of files) {
+    if (!used.has(f)) err(`${IMG_DIR}/${f}`, 'is not used by any post. Remove it, or list it as a post\'s "infographic".');
+    else if (!pngHeader(join(dir, f))) err(`${IMG_DIR}/${f}`, 'is not a PNG file');
+  }
+  return `${files.length} file${files.length === 1 ? '' : 's'}, ${used.size} post${used.size === 1 ? '' : 's'} with an infographic`;
 });
 
 // ---------------------------------------------------------------- 8. brand rules for the stylesheet and templates

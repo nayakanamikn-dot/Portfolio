@@ -11,6 +11,8 @@ searchIntent: "Informational; founders, community marketers"
 schema: "Article + FAQPage"
 related: ["canva-growth-strategy", "atlassian-business-model", "figma-growth-strategy"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "notion-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Notion logo. Notion key numbers. Users: 100 million, 2026. Fortune 100 using Notion: 62%, 2026. Annual revenue: passed ₹4,650 crore, September 2025. Notion on the WLMC lens. Wedge: A flexible page that could become notes, docs or a tracker. Loop: Users build templates and share them; others copy them and start using Notion. Moat: Company knowledge stored in Notion, templates and integrations, user habit. Ceiling: Low revenue per user, competition from Microsoft, Google and Atlassian. Money converted at ₹93 per US dollar."
 ---
 
 In 2015 Notion had a product that crashed constantly, angel money running out, and four employees. Ivan Zhao and Simon Last chose to lay the team off and start again, and moved to Kyoto because living there cost less than half as much as San Francisco. “If you looked at the burn rate, we all would’ve died together,” Zhao told Figma’s blog. “It wasn’t much of a choice.”

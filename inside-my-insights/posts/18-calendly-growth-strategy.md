@@ -11,6 +11,8 @@ searchIntent: "Informational; SaaS founders and growth marketers"
 schema: "Article + FAQPage"
 related: ["figma-growth-strategy", "atlassian-business-model", "airbnb-growth-strategy"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "calendly-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Calendly logo. Calendly key numbers. Annual recurring revenue: about ₹2,511 crore (up about 46%), end of 2023. Meetings booked: more than 1.3 billion, 2026. Seed funding before 2021: about ₹5.1 crore (OpenView), 2014. Calendly on the WLMC lens. Wedge: A link that ends scheduling email chains. Loop: Every link sent shows the product to an invitee, some of whom become senders. Moat: Brand recognition as the default link, team workflows and integrations. Ceiling: Free booking pages inside Google and Microsoft calendars. Money converted at ₹93 per US dollar."
 ---
 
 The person who discovers Calendly almost never chose it. Someone else sent them a link to book a meeting. They clicked, picked a time, got a calendar invite, and noticed the whole thing took ten seconds instead of five emails. Some of them signed up so they could send links of their own.

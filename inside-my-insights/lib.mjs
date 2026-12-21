@@ -1,6 +1,6 @@
 // Shared by build.mjs and check.mjs: site constants, reading the posts, turning Markdown into HTML.
 // Nothing here talks to the network. The same posts always produce byte-identical output.
-import { readFileSync, readdirSync } from 'node:fs';
+import { closeSync, openSync, readFileSync, readSync, readdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import MarkdownIt from 'markdown-it';
@@ -10,6 +10,7 @@ export const SITE = 'https://anamikanayak.vercel.app'; // production domain, use
 export const AUTHOR = 'Anamika Nayak';
 export const SECTION_TITLE = 'Inside My Insights';
 export const SECTION_PATH = '/insights';
+export const IMG_DIR = 'insights/img'; // the post infographics, relative to the site root (served at /insights/img/)
 export const INTRO =
   'I take the AI and tech numbers everyone is quoting and ask what they really show, and how you would test them. ' +
   'Every post lists its sources and stands on its own, so start anywhere.';
@@ -61,15 +62,29 @@ export function parseArgs(argv) {
   return opts;
 }
 
+// Width and height of a PNG file, read from its header. Anything that is not a PNG stops the build.
+export function pngSize(path) {
+  const fd = openSync(path, 'r');
+  const head = Buffer.alloc(24);
+  try {
+    readSync(fd, head, 0, 24, 0);
+  } finally {
+    closeSync(fd);
+  }
+  if (head.toString('hex', 0, 8) !== '89504e470d0a1a0a' || head.toString('latin1', 12, 16) !== 'IHDR') throw new BuildError(`${path} is not a PNG file.`);
+  return { width: head.readUInt32BE(16), height: head.readUInt32BE(20) };
+}
+
 // ---------------------------------------------------------------- front matter
 const FIELDS = {
   title: 'string', seoTitle: 'string', description: 'string', slug: 'slug', order: 'integer', date: 'date', updated: 'date', author: 'string',
   primaryKeyword: 'string', keywords: 'strings', searchIntent: 'string', schema: 'string', related: 'strings',
-  heroImageBrief: 'string', supportingImageBrief: 'string', note: 'string',
+  heroImageBrief: 'string', supportingImageBrief: 'string', note: 'string', infographic: 'string', infographicAlt: 'string',
 };
 // A post may leave these out. Without "date" and "updated" it shows no date anywhere (cards, byline, structured data, feed, sitemap).
 // "note" is a short line shown in the byline, such as how money was converted.
-const OPTIONAL = new Set(['date', 'updated', 'heroImageBrief', 'supportingImageBrief', 'note']);
+// "infographic" is a PNG in insights/img/ shown once, after the introduction; "infographicAlt" is its alt text. They go together.
+const OPTIONAL = new Set(['date', 'updated', 'heroImageBrief', 'supportingImageBrief', 'note', 'infographic', 'infographicAlt']);
 const isRealDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
 
 function parseFrontMatter(raw, file) {
@@ -107,6 +122,9 @@ function parseFrontMatter(raw, file) {
   }
   if ((data.date === null) !== (data.updated === null)) throw fail(file, 1, '"date" and "updated" go together: give both, or leave both out for a post without dates.');
   if (data.date !== null && data.updated < data.date) throw fail(file, 1, '"updated" cannot be earlier than "date".');
+  if ((data.infographic === null) !== (data.infographicAlt === null)) throw fail(file, 1, '"infographic" and "infographicAlt" go together: the image always needs its alt text.');
+  if (data.infographic !== null && !/^[a-z0-9]+(-[a-z0-9]+)*\.png$/.test(data.infographic)) throw fail(file, 1, '"infographic" must be the name of a .png file in insights/img/, such as "canva-growth-strategy-infographic.png".');
+  if (data.infographicAlt !== null && data.infographicAlt.includes('\u2014')) throw fail(file, 1, '"infographicAlt" contains an em dash. Use a comma, colon or full stop instead.');
   return { data, body: raw.slice(m[0].length), lineOffset: lines.length + 3 }; // file line of body line 0 is lines.length + 3
 }
 
@@ -238,14 +256,13 @@ export function loadPosts(postsDir) {
     if (!intro.some((t) => t.type === 'paragraph_open')) throw fail(file, 0, 'The post needs an introduction before the first ## heading.');
 
     const words = tokens.filter((t) => t.type === 'inline').map(inlineText).join(' ').split(/\s+/).filter(Boolean).length;
-    const html =
-      `<div class="lead">\n${md.renderer.render(intro, md.options, {})}</div>\n` +
-      sections
-        .map((s) => {
-          const kind = s.heading === 'FAQ' ? 'faq' : s.heading === 'Sources' ? 'sources' : 'topic';
-          return `<section class="${kind}">\n${md.renderer.render(s.tokens, md.options, {})}</section>\n`;
-        })
-        .join('');
+    const leadHtml = `<div class="lead">\n${md.renderer.render(intro, md.options, {})}</div>\n`;
+    const sectionsHtml = sections
+      .map((s) => {
+        const kind = s.heading === 'FAQ' ? 'faq' : s.heading === 'Sources' ? 'sources' : 'topic';
+        return `<section class="${kind}">\n${md.renderer.render(s.tokens, md.options, {})}</section>\n`;
+      })
+      .join('');
     return {
       ...data,
       file,
@@ -255,7 +272,8 @@ export function loadPosts(postsDir) {
       minutes: Math.max(1, Math.ceil(words / WORDS_PER_MINUTE)),
       toc,
       faq: parseFaq(faqSection[0], file, lineOffset),
-      bodyHtml: html,
+      leadHtml, // the introduction
+      sectionsHtml, // everything from the first ## heading on
       body, // the original Markdown body, used by check.mjs to prove the page text matches
     };
   });

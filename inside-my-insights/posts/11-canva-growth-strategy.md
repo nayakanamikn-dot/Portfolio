@@ -11,6 +11,8 @@ searchIntent: "Informational, with marketers and SEOs as a large share (they wan
 schema: "Article + FAQPage"
 related: ["notion-growth-strategy", "duolingo-growth-strategy", "figma-growth-strategy"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "canva-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Canva logo. Canva key numbers. Monthly active users: 265 million+ (up 20% in a year), end of 2025. Paid users: 31 million+, end of 2025. Annual recurring revenue: about ₹37,200 crore, end of 2025. Canva on the WLMC lens. Wedge: Template-first editing for non-designers. Loop: Search query to template page to free design to shared design. Moat: Template and media library, localised page inventory, brand kits in teams. Ceiling: AI tools that produce the finished design without a template. Money converted at ₹93 per US dollar."
 ---
 
 Type “resume template” or “birthday invitation” into Google and there is a good chance a Canva page sits near the top. That page shows you a grid of finished designs. Click one and you are editing it in your browser before you have made an account. Most of Canva’s growth story is in those three seconds.

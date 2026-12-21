@@ -11,6 +11,8 @@ searchIntent: "Informational; designers, PMs, SaaS founders"
 schema: "Article + FAQPage"
 related: ["canva-growth-strategy", "notion-growth-strategy", "cursor-ai-growth"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "figma-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Figma logo. Figma key numbers. Revenue: ₹3,640 crore (up 43%), Q3 2026. Net dollar retention: 131% (fifth straight quarter above 130%), Q3 2026. Customers paying above ₹9.3 lakh a year: 16,566, Q3 2026. Figma on the WLMC lens. Wedge: Fast, professional interface design in a browser. Loop: A designer shares a link; viewers and developers join free; teams standardise. Moat: Shared files across whole product teams, design systems, plugins, Dev Mode. Ceiling: AI inference costs on a seat-priced model, AI tools that generate interfaces. Money converted at ₹93 per US dollar."
 ---
 
 Figma spent four years building before most people could use it. Dylan Field and Evan Wallace started the company in 2012 and launched the editor publicly in 2016, a long time for a startup to stay quiet. The bet they were working on, a professional design tool that runs in a web browser, sounded impossible to most investors at the time.

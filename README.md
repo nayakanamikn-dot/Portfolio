@@ -56,7 +56,8 @@ Routes: `/insights` (index), `/insights/<slug>` (one page per post), `/insights/
 - `inside-my-insights/build.mjs`, `lib.mjs` and `templates.mjs` are the generator (markdown-it, with a short allow-list of Markdown features).
 - `inside-my-insights/check.mjs` is the checker.
 - `inside-my-insights/more-from-me.json` holds the notes and videos shown below the posts on `/insights`.
-- `inside-my-insights/IMAGE_TODO.md` is a generated list of each post's hero and supporting image briefs. Images are not rendered yet.
+- `inside-my-insights/IMAGE_TODO.md` is a generated list of each post's hero and supporting image briefs, and of the infographics in use.
+- `insights/img/` holds one infographic PNG per post that has one (posts 11 to 20). Each is shown once, after the post's introduction, with its alt text. The checker fails on a file there that no post uses.
 - `insights/insights.css` is the hand-written stylesheet for the section. It reuses the colours, fonts and type scale of `dist/styles.css`, and the checker fails on any colour or font that is not already there, and on any type size outside a short named list for long-form reading.
 - Everything else in `insights/`, plus `sitemap.xml` and `robots.txt` at the root, is generated. Do not edit it by hand.
 
@@ -77,7 +78,7 @@ Commit the generated files together with the Markdown. `npm run check` fails whe
 
 ### Add a post
 
-1. Copy a file in `inside-my-insights/posts/`, rename it `NN-slug.md`, then edit the front matter and the text. Front matter is `key: value` lines between two `---` lines, and every value is JSON (strings in double quotes, lists in square brackets). Required keys: `title`, `seoTitle`, `description`, `slug`, `order`, `author`, `primaryKeyword`, `keywords`, `searchIntent`, `schema`, `related` (exactly three slugs). Optional keys: `date` and `updated` (give both, or leave both out and the post shows no date anywhere: cards, byline, structured data, RSS, sitemap), `heroImageBrief` and `supportingImageBrief`, and `note`, a short line shown at the end of the byline (posts 11 to 20 use it for how money was converted).
+1. Copy a file in `inside-my-insights/posts/`, rename it `NN-slug.md`, then edit the front matter and the text. Front matter is `key: value` lines between two `---` lines, and every value is JSON (strings in double quotes, lists in square brackets). Required keys: `title`, `seoTitle`, `description`, `slug`, `order`, `author`, `primaryKeyword`, `keywords`, `searchIntent`, `schema`, `related` (exactly three slugs). Optional keys: `date` and `updated` (give both, or leave both out and the post shows no date anywhere: cards, byline, structured data, RSS, sitemap), `heroImageBrief` and `supportingImageBrief`, `note`, a short line shown at the end of the byline (posts 11 to 20 use it for how money was converted), and `infographic` with `infographicAlt` (give both): the name of a PNG in `insights/img/` and its alt text. The alt text must describe everything the image shows, because screen readers read only that. Keep each PNG under 300 KB.
 2. Body: `##` for sections, `###` for FAQ questions under `## FAQ`, and a `## Sources` section. Supported Markdown is paragraphs, bullet and numbered lists, one kind of table, quotes (shown as a callout), bold, italic and links that start with `https://` or are `/insights/<slug>`. Anything else stops the build and names the file and line.
 3. Run `npm run build` and `npm run check`, then commit.
 

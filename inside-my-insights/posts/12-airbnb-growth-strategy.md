@@ -11,6 +11,8 @@ searchIntent: "Informational; founders and marketing students"
 schema: "Article + FAQPage"
 related: ["stripe-growth-strategy", "zerodha-business-model", "calendly-growth-strategy"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "airbnb-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Airbnb logo. Airbnb key numbers. Revenue: ₹45,282 crore (up 19%), Q3 2026. Nights and seats booked: 155 million (up 16%, from 10% growth in Q2), Q3 2026. First Y Combinator cheque: ₹18.6 lakh for 6%, early 2009. Airbnb on the WLMC lens. Wedge: Rooms when hotels were full or too expensive. Loop: Hosts list, guests review, better reviews win bookings, earnings attract more hosts. Moat: Reviews, unique supply, brand trust, app habit. Ceiling: City regulation of short-term rentals, competition from hotel platforms. Money converted at ₹93 per US dollar."
 ---
 
 The Craigslist hack is the most retold part of Airbnb’s early growth, and probably the least important. If you read growth-marketing threads you would think a scraping bot built a ₹9 lakh crore company. What the founders actually spent their weekends on was less clever and more useful: flying to New York with a rented camera and photographing strangers’ apartments.

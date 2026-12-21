@@ -11,6 +11,8 @@ searchIntent: "Informational; B2B SaaS founders, GTM leaders"
 schema: "Article + FAQPage"
 related: ["cursor-ai-growth", "calendly-growth-strategy", "notion-growth-strategy"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "atlassian-business-model-infographic.png"
+infographicAlt: "Infographic with the Atlassian logo. Atlassian key numbers. Revenue: about ₹61,120 crore (up 26%), FY26 (July 2025 to June 2026). Non-GAAP operating margin: 30% (from 25%), FY26. First venture round: about ₹558 crore (Accel), 2010. Atlassian on the WLMC lens. Wedge: Cheap, self-serve issue tracking for software teams. Loop: One team adopts Jira; teams that work with it adopt it too; developers carry it between jobs. Moat: Years of workflows, Marketplace add-ons, data in Jira and Confluence. Ceiling: Large enterprises need sales and migration help; newer tools such as Linear win new teams. Money converted at ₹93 per US dollar."
 ---
 
 In 2010, eight years after it was founded, Atlassian took its first venture money: about ₹558 crore from Accel. TechCrunch noted at the time that the company had 225 employees and hardly any of them in sales. That was the point. Atlassian sold enterprise software the way most companies sell a phone app, through a website and a credit card.

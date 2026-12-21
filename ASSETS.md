@@ -24,6 +24,11 @@ Google Fonts is the only optional online visual resource; system-font fallbacks 
 - Eight user-supplied client logos are proportionally fitted on white backgrounds; transparent margins were trimmed and web versions optimized. FusionTecZ uses CSS monochrome treatment for contrast.
 - Case-brand logos use the Logos catalog, Simple Icons, and official LodgIQ and Third Wave Coffee website assets. Exact source URLs appear in `dist/assets/case-logos/sources.json`. The PhonePe, LinkedIn and Groww/Zerodha logos are cropped from the covers of the supplied case-study PDFs.
 
+## Inside My Insights infographics
+
+- The ten infographics in `insights/img/` are original layouts in the site's own colours and fonts. Every number and line on them is taken from the post it sits in.
+- Company logos identify the company a post is about. They remain the trademarks of their owners. Sources: Canva, from the canva.com/about page header; Airbnb, from the airbnb.com header; Duolingo, the logo file on Duolingo's home page; Figma, Figma's official brand pack; Notion, the logo lockup on notion.com; Stripe, Cursor, Calendly, Zerodha and Atlassian, user-supplied logo images.
+
 ## Document viewer
 
 - PDF.js 5.6.205 is bundled from the installed `pdfjs-dist` package. Its Apache 2.0 license is in `dist/vendor/pdfjs/LICENSE`.

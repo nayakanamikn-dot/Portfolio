@@ -11,6 +11,8 @@ searchIntent: "Informational with news freshness; AI founders, engineers, invest
 schema: "Article + FAQPage"
 related: ["stripe-growth-strategy", "atlassian-business-model", "figma-growth-strategy"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "cursor-ai-growth-infographic.png"
+infographicAlt: "Infographic with the Cursor logo. Cursor key numbers, a bar chart of annualised revenue: about ₹9.3 crore in December 2023; about ₹930 crore in January 2025; about ₹9,300 crore in November 2025; about ₹18,600 crore in February 2026; about ₹37,200 crore in early June 2026, about 75% from enterprises. Cursor on the WLMC lens. Wedge: AI-native coding inside a familiar VS Code editor. Loop: Developers share what Cursor built; teammates try it; companies buy it. Moat: Editor-level integration, usage data, in-house models, SpaceX compute since 2026. Ceiling: Model costs, rivals owned by model makers, now SpaceX’s strategic priorities. Money converted at ₹93 per US dollar."
 ---
 
 In December 2023 Cursor was making revenue at a rate of about ₹9.3 crore a year. By early June 2026, Forbes reported the figure at about ₹37,200 crore. Two months later the company behind it, Anysphere, was a wholly owned subsidiary of SpaceX, bought for about ₹5.58 lakh crore in stock.

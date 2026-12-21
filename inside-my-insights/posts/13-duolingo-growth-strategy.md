@@ -11,6 +11,8 @@ searchIntent: "Informational; product managers and app founders"
 schema: "Article + FAQPage"
 related: ["canva-growth-strategy", "notion-growth-strategy", "cursor-ai-growth"]
 note: "Money converted at ₹93 per US dollar"
+infographic: "duolingo-growth-strategy-infographic.png"
+infographicAlt: "Infographic with the Duolingo logo. Duolingo key numbers. Daily active users: 64.9 million (up 29%), Q3 2026. Paid subscribers: 13.1 million (up 14%), end of Q3 2026. Users with a 365-day streak: more than 10 million, February 2026. Duolingo on the WLMC lens. Wedge: Free, five-minute language lessons on a phone. Loop: Streaks and reminders bring users back; shared streaks and social posts bring new ones. Moat: Years of experiment data, a mascot people like, the habit itself. Ceiling: Paid conversion, and free AI tutors that compete for the same daily minutes. Money converted at ₹93 per US dollar."
 ---
 
 In Q3 2026, Duolingo’s daily active users grew 29%. Its paid subscribers grew 14%. Most write-ups of Duolingo stop at the first number and the owl memes. The gap between the two numbers is more interesting, because Duolingo chose it on purpose.
